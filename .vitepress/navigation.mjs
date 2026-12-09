@@ -26,6 +26,14 @@ const toolItems = [
 
 const newsItems = [
   {
+    key: 'tga2026',
+    path: '/news/the-game-awards-2026-chinese-aaa-nominations'
+  },
+  {
+    key: 'yanyunBeyond',
+    path: '/news/where-winds-meet-beyond-showcase-jiangnan-2026'
+  },
+  {
     key: 'goldenJoystick',
     path: '/news/golden-joystick-awards-2026-nominations'
   },

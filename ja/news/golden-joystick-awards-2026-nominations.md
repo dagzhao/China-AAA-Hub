@@ -15,7 +15,9 @@ keywords:
 
 <p><em>2026年11月10日 · 業界ニュース · 読了目安 6分</em></p>
 
-中国のAAAシングルプレイゲームが、世界最高峰のアワードにおいて歴史的な快挙を達成しました。英国で開催される**第44回ゴールデン・ジョイスティック・アワード（Golden Joystick Awards 2026）**の公式ノミネート作品が発表され、S-GAMEが手掛けるUE5アクションRPG『ファントムブレイド ゼロ（Phantom Blade Zero / 影之刃零）』が、最高賞である**「アルティメット・ゲーム・オブ・ザ・イヤー（Ultimate Game of the Year）」候補12作品**に選出されました。さらに、ゲームサイエンス（Game Science）が開発を進める最新神話アクション『黒神話：鐘馗（Black Myth: Zhong Kui）』も、**「最優秀期待作（Most Wanted Game）」**にノミネートされました。
+> 🏆 **結果更新（2026年11月11日）：** Ultimate Game of the Yearは『Resident Evil Requiem』が得票率 **17%** で受賞し、**『ファントムブレイド ゼロ』** は得票率 **16%** で準優勝（発売から投票締切まで約2日ながら首位と1ポイント差）。Most Wanted Gameは『The Witcher 4』が受賞しました（『黒神話：鐘馗』と『湮滅の潮』もノミネート）。最新記事：[TGA 2026 ノミネート＆見どころ：『ファントムブレイド ゼロ』がGOTY含む5部門選出](/ja/news/the-game-awards-2026-chinese-aaa-nominations)。
+
+中国のAAAシングルプレイゲームが、世界最高峰のアワードにおいて歴史的な快挙を達成しました。英国で開催される **第44回ゴールデン・ジョイスティック・アワード（Golden Joystick Awards 2026）** の公式ノミネート作品が発表され、S-GAMEが手掛けるUE5アクションRPG『ファントムブレイド ゼロ（Phantom Blade Zero / 影之刃零）』が、最高賞である **「アルティメット・ゲーム・オブ・ザ・イヤー（Ultimate Game of the Year）」候補12作品** に選出されました。さらに、ゲームサイエンス（Game Science）が開発を進める最新神話アクション『黒神話：鐘馗（Black Myth: Zhong Kui）』も、**「最優秀期待作（Most Wanted Game）」** にノミネートされました。
 
 <figure class="hero-figure">
   <img src="/images/pbzero-1.jpg" alt="ファントムブレイド ゼロと黒神話鐘馗がゴールデンジョイスティックアワード2026にノミネート" width="1184" height="718" loading="eager" fetchpriority="high" />

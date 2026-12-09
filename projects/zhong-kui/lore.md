@@ -215,14 +215,15 @@ Figure 3 reveals a fascinating multicultural narrative through the lady's entour
 
 **Still no release date.** The official FAQ says even producer Feng Ji "doesn't know" yet. The game is a premium single-player action RPG for PC and mainstream consoles, not a Wukong DLC or direct sequel.
 
-### 🗓️ September–October: A Nomination, a Clay Bird and the Music
+### 🗓️ September–December: A Nomination, a Clay Bird, Music and Quiet Development
 
 - **September 1** — Yang Qi posted an in-engine lighting and material test on ArtStation, saying there is **no final design or render yet** and the team is still polishing.
 - **September 6** — Fans spotted a Game Science job listing for a **senior 3D scene/map editor**, with open-world or large-map experience as a plus — fuelling open-world speculation, though a job requirement is not an official confirmation.
-- **September 25** — *Zhong Kui* was nominated for **Most Wanted Game** at the **2026 Golden Joystick Awards**. Voting closes **October 23**; the ceremony is in **London on November 11**. The category usually favors titles arriving in 2027 or later.
+- **September 25** — *Zhong Kui* was nominated for **Most Wanted Game** at the **2026 Golden Joystick Awards**. At the **November 11** ceremony in London, the award ultimately went to *The Witcher 4*.
 - **October 19** — Yang Qi posted a clay sculpture on Xiaohongshu; its big-nosed, heron-like look reminded fans of *The Boy and the Heron*, sparking a theory that the protagonist is Zhong Kui's friend **Du Ping**, with Zhong Kui appearing as a guide. Game Science has not responded.
 - **October 21** — **Li Jiaqi**, founder of 8082Audio and the audio lead on *Wukong*, said the *Zhong Kui* score is still being polished. Feng Ji's reaction: it makes you feel **"the exhaustion of middle age"** — more relaxed and street-level than Wukong's bombast.
-- **Development timeline** — Full production reportedly began in **June 2025**, about 16 months ago. The frequently cited **2028** release window is media and community speculation, not an official date.
+- **November–December 2026** — Game Science has maintained a quiet development pace, releasing no new trailers since the August 20 gameplay demo and receiving no TGA 2026 nominations. The official release date and platform details remain unannounced.
+- **Development timeline** — Full production reportedly began in **June 2025**, about 18 months ago. The frequently cited **2028** release window is media and community speculation, not an official date.
 - **No new trailer** — Gamescom's Opening Night Live did not show a new *Zhong Kui* film (the August 20 demo served as the material), and there was no TGS 2026 showing. The official accounts' latest *Zhong Kui* post remains **August 20**.
 - **Still unconfirmed** — Real-time Yin-Yang realm switching, the Seven-Star Sword's two forms, and a rideable tiger are all fan deductions. The game keeps *Wukong*'s combat feel but rebuilds it around sword momentum, parrying, talismans and possession.
 

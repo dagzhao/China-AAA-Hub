@@ -31,10 +31,11 @@ keywords:
 | **失落之魂** | 已发售 | 2025年8月29日 | PS5、PC |
 | **燕云十六声** | 已上线 | 2025年11月14日（国际服）/ 2024年12月27日（国服） | PC、PS5、移动端；Xbox Series X\|S 2026年6月8日 |
 | **影之刃零** | 已发售 | **2026年10月29日**（北京时间；美国时区10月28日） | PS5（支持 PS5 Pro 强化）、PC |
-| **万物契约** | 开发中 | 待定（媒体推测 2026） | PS5、PC、移动端 |
+| **昭和米国物语** | 开发中 | **2027年10月28日** | PS5、PC |
 | **湮灭之潮** | 开发中 | 未公布（媒体多推测 2027） | PS5、Xbox Series X\|S、PC |
 | **黑神话：钟馗** | 开发中 | 未公布 | PC、主流主机 |
 | **百面千相** | 开发中 | 待定 | PS5、PC（未确认） |
+| **万物契约** | 状态不明 | 待定（2026 年持续沉寂） | PS5、PC、移动端 |
 
 > 除标注“推测”外，日期均为官方信息。“未公布”表示官方尚未给出具体发售日。
 >
@@ -61,13 +62,13 @@ keywords:
 <a class="chronicle-card" href="./projects/yanyun">
   <span class="chronicle-status">🟢 已上线</span>
   <h3>燕云十六声</h3>
-  <p>五代十国开放世界武侠——一周年「滹沱战役」11月13日上线。</p>
+  <p>TGA 最佳移动游戏提名 · 12 月 25 日全球免费上线江南（杭州）大地图。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/phantom-blade">
   <span class="chronicle-status">🟢 已发售</span>
   <h3>影之刃零</h3>
-  <p>已发售——72 小时破 400 万销量，入围金摇杆年度终极游戏。</p>
+  <p>TGA 2026 五项提名（含年度游戏）· 金摇杆亚军 · 新内容确认开发中。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/tides-of-annihilation">
@@ -89,10 +90,10 @@ keywords:
 <div class="chronicle-grid">
 
 <div class="chronicle-card">
-  <span class="chronicle-status">🔜 虚幻5大作 · 待定（媒体推测 2026）</span>
-  <h3>万物契约（Ballad of Antara）</h3>
-  <p><strong>TipsWorks（叠纸游戏）· 暗黑奇幻 ARPG · PS5、PC、移动端</strong><br>
-  《帕斯卡契约》原班团队倾力打造的虚幻 5 暗黑奇幻新作。独创“常态世界与幽境（Para）”双界穿梭探索，支持多名信使切换操作与最多 3 人联机。</p>
+  <span class="chronicle-status">🔜 2027年10月28日 · 官方定档</span>
+  <h3>昭和米国物语（Showa American Story）</h3>
+  <p><strong>铃空游戏 NEKCOM · 末世动作 RPG · PS5、PC</strong><br>
+  以昭和文化反向“殖民”美国为舞台的 B 级片风格公路动作 RPG。官方确认核心内容已全部完成，延至 2027 年 10 月 28 日发售以进行全面打磨与优化。</p>
 </div>
 
 <div class="chronicle-card">
@@ -100,6 +101,13 @@ keywords:
   <h3>百面千相（Project: The Perceiver）</h3>
   <p><strong>叠纸游戏（十七折工作室）· 开放世界武侠 · PS5、PC（未确认）</strong><br>
   多平台中国风开放世界动作大作。立足乱世王朝与中式哲学，以“面具”承载不同流派剑招与信念，演绎攻防博弈与写意江湖行。</p>
+</div>
+
+<div class="chronicle-card">
+  <span class="chronicle-status">⚪ 状态不明 · 待定</span>
+  <h3>万物契约（Ballad of Antara）</h3>
+  <p><strong>TipsWorks（叠纸游戏）· 暗黑奇幻 ARPG · PS5、PC、移动端</strong><br>
+  《帕斯卡契约》团队打造的虚幻 5 暗黑奇幻新作。2026 年全年几无官方动态，业内传出团队缩编与重组消息，但官方尚未正式公布取消或新发售窗口。</p>
 </div>
 
 </div>

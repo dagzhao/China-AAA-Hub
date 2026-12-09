@@ -10,10 +10,22 @@ image: "/images/zhongkui-04.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-nominations">
+  <span class="chronicle-status">12月9日 · TGA 2026</span>
+  <h3>TGA 2026：《影之刃零》获年度游戏等 5 项提名</h3>
+  <p>金摇杆 16% 屈居亚军后冲刺 TGA，Steam 好评率升至 95%+ 且官宣新内容开发中；《燕云十六声》入围最佳移动。</p>
+</a>
+
+<a class="chronicle-card" href="./where-winds-meet-beyond-showcase-jiangnan-2026">
+  <span class="chronicle-status">12月6日 · 燕云十六声</span>
+  <h3>二周年「破界」：12 月 25 日免费开放江南</h3>
+  <p>杭州水乡大都会圣诞免费上线，奥斯卡影后杨紫琼加盟合作，DLSS 5 已全球实装。</p>
+</a>
+
 <a class="chronicle-card" href="./golden-joystick-awards-2026-nominations">
-  <span class="chronicle-status">11月10日 · 业界快讯</span>
-  <h3>2026 金摇杆奖双提名揭晓</h3>
-  <p>《影之刃零》入围年度终极游戏 12 强候选，《黑神话：钟馗》获最受期待提名。</p>
+  <span class="chronicle-status">11月11日 · 业界快讯</span>
+  <h3>2026 金摇杆奖赛果揭晓</h3>
+  <p>《影之刃零》以 16% 得票率斩获年度终极游戏亚军，《黑神话：钟馗》入围最受期待。</p>
 </a>
 
 <a class="chronicle-card" href="./phantom-blade-zero-4-million-milestone">

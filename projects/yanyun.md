@@ -1,22 +1,24 @@
 ---
-title: "Where Winds Meet — 1st Anniversary 'Hutuo Battlefield', 2.3 & 100M Players"
-description: "Where Winds Meet's 2026 updates: Nov 13 First Global Anniversary, major Hutuo Battlefield expansion, Yuen Woo-ping Dual Spears, 2.3 Qingzhou and 100M players."
+title: "Where Winds Meet — Free Jiangnan Expansion Dec 25, Michelle Yeoh, DLSS 5 & TGA 2026"
+description: "Where Winds Meet 2026 updates: Dec 25 free Jiangnan expansion (Hangzhou), Michelle Yeoh collaboration, TGA 2026 Best Mobile Game nomination, NVIDIA DLSS 5 live, Hutuo Battlefield and 100M+ players."
 image: "/images/yanyun-1.jpg"
 date: 2026-02-05
 keywords:
   - Where Winds Meet
+  - Jiangnan expansion
+  - Hangzhou
+  - Michelle Yeoh
+  - TGA 2026 Best Mobile Game
+  - NVIDIA DLSS 5
   - Hutuo Battlefield
-  - 1st Anniversary Update
-  - Dual Spears
   - wuxia open world
   - crossplay xbox ps5 pc
-  - Yuen Woo-ping
   - games like black myth wukong
 ---
 
 # Where Winds Meet
 
-> 📰 **Latest:** [Where Winds Meet 1st Anniversary & Hutuo Battlefield Expansion Arrives Nov 13](/news/where-winds-meet-2-3-qingzhou) · [Qingzhou & DLSS 5](/news/where-winds-meet-2-3-qingzhou)
+> 📰 **Latest:** [Beyond Showcase: Free Jiangnan Expansion Dec 25, Michelle Yeoh & 2027 Crossovers](/news/where-winds-meet-beyond-showcase-jiangnan-2026) · [Version 2.3 Qingzhou & DLSS 5](/news/where-winds-meet-2-3-qingzhou)
 
 ## 1. Historical Context: The Chaos of Yanyun
 Set during the turbulent end of the Five Dynasties and Ten Kingdoms period, the game explores a world where old orders have crumbled. In the desolate lands of the Sixteen Prefectures of Yanyun, players take on the role of a wanderer forging their own path amidst the tides of history.
@@ -86,18 +88,18 @@ Set during the turbulent end of the Five Dynasties and Ten Kingdoms period, the 
 - **New weapon: Ribbon Drum (舞绫鼓)** — paired with the **Silkbind: Wings (牵丝·翊)** style, using long ribbons for crowd control and drum beats to buff allies.
 - **Three world bosses** — **Tidewatcher (观潮客)**, **Old Raftsman (筏师的爷爷)** and **Shuttlecock Champion (祝英晗)**.
 - **Progression & events** — solo level cap raised from 17 to 18; Season 5 **"Ever Aflame"**. Qingzhou's opening month and **Exam Showdown** run **October 15–November 14**; **New Armament Drill** runs **October 15–29**; **Bubble Party** and **Merchant's Way** open **October 22**; **Penglai Isle** and the **Mount Tai Blizzard** campaign arrive **October 29**.
-- **DLSS 5** — announced on **October 13–14**, with full **DLSS 5 (3D-Guided Neural Rendering)** coming to the PC version by **late November**. *Where Winds Meet* is one of the first three games in the world to support it.
-- **Reception** — some players feel Qingzhou is more of a "themed mini-map" than a full region; performance and shader-compilation stutters were also raised, and DLSS 5 was not available at launch.
+- **DLSS 5** — announced on **October 13–14** and officially **rolled out globally on PC on November 24, 2026** with full **NVIDIA DLSS 5 (3D-Guided Neural Rendering)** support, making *Where Winds Meet* one of the first games in the world to ship with it.
+- **Reception** — some players felt Qingzhou was more of a "themed mini-map" than a full region; performance and shader-compilation stutters were also raised, and DLSS 5 was not yet available at 2.3's October launch before arriving in late November.
 
-## 6. First Global Anniversary & "Hutuo Battlefield" (Nov 13, 2026)
+## 6. First Global Anniversary & "Hutuo Battlefield" (Launched Nov 13, 2026)
 
-NetEase Games and Everstone Studio officially confirmed that the game's **first global anniversary celebration and major expansion "Hutuo Battlefield" launches worldwide on November 13, 2026 (in 48 hours)** across PC, PlayStation 5, Xbox Series X|S, and mobile:
+NetEase Games and Everstone Studio officially launched the game's **first global anniversary celebration and major expansion "Hutuo Battlefield" worldwide on November 13, 2026** across PC, PlayStation 5, Xbox Series X|S, and mobile:
 
-- **War-torn frontier: Hutuo Battlefield** — Unveils the sprawling, gritty frontline campaign of Hutuo along the Yellow River, centered on the historic Battle of Zhongdu Bridge. Shifts tone decisively toward epic border warfare and falling dynasties.
-- **Formidable commanders and world bosses** — Introduces Khitan general **Xiao Han** (equipped with Blood-forged Super Armor) and roaming open-world bosses **Yelu Abuli** and **Bingshen**.
-- **Yuen Woo-ping choreographed "Dual Spears" style** — Following Drunken Fist, legendary action director **Yuen Woo-ping** returned to choreograph the brand-new **Dual Spears** martial art, allowing fluid real-time switching between lightning-fast thrusts and heavy poise-breaking strikes.
-- **Historic anniversary rewards & cross-play** — Delivers the most generous anniversary login rewards, weapon skins, and commemorative titles since launch, alongside cross-platform progression and cross-play across all active devices.
-- **Penglai Isle late-October rollout** — On **October 29**, the second phase of Version 2.3 unlocked the Penglai sea territory, the snowy cold-case investigation "Murders in the Snow", and spatial dreamcore corridors.
+- **War-torn frontier: Hutuo Battlefield** — Unveiled the Hidden Mountain finale frontier region of **Hutuo** along the Yellow River, centered on the historic Battle of Zhongdu Bridge and northern/southern border warfare.
+- **Formidable commanders and world bosses** — Introduced Khitan general **Xiao Han** alongside roaming world bosses **Bingshen** and **Yelu Abuli**.
+- **Yuen Woo-ping choreographed "Dual Spears" style** — Following Drunken Fist, legendary action director **Yuen Woo-ping** returned to help choreograph the brand-new **Dual Spears** martial art, allowing fluid real-time switching between light and heavy spear forms.
+- **First anniversary rewards & casual modes** — Delivered a free anniversary outfit selector and generous commemorative rewards, alongside new casual jianghu modes including **Horse-Racing Chess** and **Jianghu Tactics**.
+- **Penglai Isle late-October rollout** — Earlier on **October 29**, the second phase of Version 2.3 unlocked the Penglai sea territory, the snowy cold-case investigation "Murders in the Snow", and spatial dreamcore corridors leading into the anniversary update.
 
 ## 7. China Server: Running About Half a Year Ahead
 
@@ -109,9 +111,18 @@ The China server has its own, faster content cadence:
 
 ## 8. Audience, Awards and Crossovers
 
-- **100 million players** — On **August 26, 2026**, NetEase announced **100 million cumulative registered players**, up from 80 million+ in June. This is registrations, not monthly active users.
+- **100 million players** — On **August 26, 2026**, NetEase announced **100 million cumulative registered players** (up from 80 million+ in June) and reiterated the milestone in its **November Q3 financial report**. This is registrations, not monthly active users.
 - **Mobile revenue** — About **$223.7 million** by **June 16, 2026** (AppMagic estimate), including roughly **$94.2 million** since the December 2025 global mobile launch; China accounts for about **77%** of recent mobile revenue.
 - **Steam** — The all-time peak was around **250,600** at the November 2025 launch; the **October 2026 peak is 20,678**, with a monthly average of about **8,647**. Ratings sit at **86–87% positive** across 113,000–116,000 reviews; Metacritic is around **71** from critics and **6.9–7.2** from users.
-- **Awards** — At Gamescom 2026 the game won **Best Mobile Game** and used the show to announce the 100-million milestone. It did not appear at TGS 2026.
+- **Awards** — Won **Best Mobile Game** at Gamescom 2026 (where the 100-million milestone was announced), and earned a **The Game Awards 2026 (TGA 2026)** nomination for **Best Mobile Game** on **November 18, 2026** (ceremony on December 10 PT / December 11 Beijing Time). It did not appear at TGS 2026.
 - **Crossovers** — *The Legend of White Snake* event "牵缘记" launched **August 2**; KFC ran a 400-store campaign in March; McDonald's ran a Mid-Autumn collaboration from **September 16 to October 7**; Taiwan's icash 2.0 released eight themed cards from **September 30 to December 31**.
 - **Switch 2** — No announcement. Producer **Joy Chen** has said the team has heard the requests but will only expand to new hardware when it can deliver a **fully equivalent experience**, not merely to hit a deadline.
+
+## 9. TGA 2026 Nomination & "Beyond" 2nd Anniversary Showcase (Dec 4, 2026)
+
+On **December 4, 2026**, NetEase Games and Everstone Studio hosted ***Where Winds Meet: Beyond Showcase*** (Chinese theme: **"World Wuxia, Two Years in Unison / Beyond"**), laying out the game's late-2026 and 2027 roadmap on the heels of its **TGA 2026 Best Mobile Game** nomination and **November 24** global **NVIDIA DLSS 5** launch:
+
+- **Free "Jiangnan" expansion launches globally on December 25, 2026** — The game's largest map expansion yet opens with the Song-era canal metropolis of **Hangzhou**, featuring **12 distinct districts**, **15,000+ active NPCs**, and **layered water-and-land exploration**.
+- **China server 2nd Anniversary "Beyond" (破界) progress** — Running ahead of the global schedule, the Chinese version's concurrent 2nd Anniversary update expands into the eerie **Gusu** region, the **Weiyang City** story finale, the new **Coiling Dragon Staff** martial art, and a **custom body-type system**.
+- **Oscar winner Michelle Yeoh joins** — Academy Award–winning actress **Michelle Yeoh** was named **Global Martial Arts Grandmaster**, launching an in-depth 2027 collaboration celebrating the "Beyond" wuxia spirit.
+- **Three major 2027 crossovers** — Official collaborations were announced with ***Detroit: Become Human***, ***Kingdom Come: Deliverance II***, and ***The Blood of Dawnwalker*** (specific 2027 release dates and formats to be revealed later).

@@ -547,7 +547,7 @@
 
   .special-sections .project-card-custom:first-child .card-content {
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.5fr);
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.45fr);
     grid-template-rows: auto 1fr auto;
     grid-template-areas:
       "head media"
@@ -613,9 +613,22 @@
   box-shadow: var(--shadow-card);
 }
 
-/* 未发售：朱砂左边条 */
+/* 未发售：朱砂左边条 + 微妙底部渐变区分 */
 .project-card-custom.upcoming {
   border-left: 4px solid var(--cinnabar);
+  background: linear-gradient(135deg, rgba(163, 0, 0, 0.06) 0%, var(--ink-600) 42%);
+}
+
+.project-card-custom .image-row img {
+  transition: transform 0.35s ease, border-color 0.25s ease;
+}
+
+.project-card-custom:hover .image-row img {
+  border-color: var(--cinnabar-line);
+}
+
+.project-card-custom .image-row img:hover {
+  transform: scale(1.02);
 }
 
 .card-content h3 {
@@ -855,22 +868,40 @@
   background: var(--ink-700);
 }
 
-/* 表格：手机上会横滑的那几张，给右侧一个渐隐提示 */
+/* 表格：桌面端 100% 撑满内容区，移动端切换为横滑并保留右侧渐隐提示 */
 .vp-doc table {
-  display: block;
-  overflow-x: auto;
+  display: table;
+  width: 100%;
   border-radius: var(--radius-sm);
   border-collapse: separate;
   border-spacing: 0;
-  background:
-    linear-gradient(to left, var(--ink-800) 0%, transparent 24px) right /
-      24px 100% no-repeat;
+  border: 1px solid var(--ink-400);
+  overflow: hidden;
   scrollbar-width: thin;
   scrollbar-color: var(--ink-400) transparent;
 }
 
+.vp-doc tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.vp-doc tbody tr:hover {
+  background: rgba(163, 0, 0, 0.08);
+}
+
 /* 窄屏下表格原本会被挤到与容器同宽，每列只剩几十像素。
-   设了单元格下限后，表格保持可读并出现横向滚动。 */
+   768px 以下改为横向滚动并设单元格下限，保持可读。 */
+@media (max-width: 768px) {
+  .vp-doc table {
+    display: block;
+    overflow-x: auto;
+    border: none;
+    background:
+      linear-gradient(to left, var(--ink-800) 0%, transparent 28px) right /
+        28px 100% no-repeat;
+  }
+}
+
 @media (max-width: 640px) {
   .vp-doc th,
   .vp-doc td {
@@ -972,9 +1003,11 @@
   }
 
   .project-card-custom:hover,
+  .project-card-custom .image-row img:hover,
   .tool-card:hover,
   .VPFeature:hover,
   .highlight-card:hover,
+  a.chronicle-card:hover,
   .VPNavBar .logo:hover {
     transform: none;
   }
@@ -1015,13 +1048,6 @@
 
   .VPHomeHero .tagline {
     max-width: none;
-  }
-
-  /* 长表格靠横滑，右侧留个渐隐暗示 */
-  .vp-doc table {
-    background:
-      linear-gradient(to left, var(--ink-800) 0%, transparent 28px) right /
-        28px 100% no-repeat;
   }
 
   /* 窄屏收紧标题节奏：桌面那档 64px 的章间距在手机上一屏放不下 */
@@ -1141,6 +1167,48 @@
   margin-top: var(--sp-5);
 }
 
+/* 首页 Latest Updates 固定展示 4 篇：桌面端排 2×2，避免 3+1 留下空白行 */
+@media (min-width: 768px) {
+  .VPHome .chronicle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 区块尾「查看全部」入口：替代裸文本链接 */
+.section-more {
+  margin-top: var(--sp-5);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.section-more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--ink-400);
+  border-radius: var(--radius-sm);
+  background: var(--ink-700);
+  color: var(--accent) !important;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.section-more-link:hover {
+  border-color: var(--cinnabar);
+  background: var(--cinnabar-soft);
+  color: var(--paper) !important;
+}
+
+.section-more-link:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+}
+
 /* 这一页没有目录，右栏原本只是空占位，还把内容挤到左边。
    收起 aside 并放宽内容，5 张卡在桌面正好排成 3 + 2 居中。 */
 .VPDoc:has(.chronicle-grid) .aside {
@@ -1185,14 +1253,19 @@
   transition: opacity 0.3s ease;
 }
 
-.chronicle-card:hover::before {
+a.chronicle-card:hover::before {
   opacity: 1;
 }
 
-.chronicle-card:hover {
+a.chronicle-card:hover {
   border-color: var(--cinnabar);
   transform: translateY(-4px);
   box-shadow: var(--shadow-card);
+}
+
+/* 非链接的观察名单卡（div.chronicle-card）不上浮，避免误导点击 */
+div.chronicle-card:hover {
+  border-color: var(--cinnabar-line);
 }
 
 .chronicle-card:focus-visible {
@@ -1284,6 +1357,16 @@
   background: linear-gradient(180deg, var(--ink-600), var(--ink-700));
 }
 
+.stat-card:has(.is-accent) {
+  border-color: var(--cinnabar-line);
+  border-top: 2px solid var(--cinnabar);
+  background: linear-gradient(
+    180deg,
+    rgba(163, 0, 0, 0.1) 0%,
+    var(--ink-700) 100%
+  );
+}
+
 .stat-label {
   font-size: 12px;
   letter-spacing: 0.06em;
@@ -1356,4 +1439,103 @@
   .stat-value {
     font-size: 1.5rem;
   }
+}
+
+/* ===== 18. FAQ 折叠手风琴（<details class="faq-item">）===================
+   原页面使用原生 <details class="faq-item"> 无任何样式，暗色下视觉粗糙。
+   现统一到水墨卡片体系：48px 触控热区、朱砂高光、自定义 + / × 指示符。 */
+.vp-doc details.faq-item {
+  margin: var(--sp-3) 0;
+  background: var(--ink-600);
+  border: 1px solid var(--ink-400);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vp-doc details.faq-item:hover {
+  border-color: var(--cinnabar-line);
+}
+
+.vp-doc details.faq-item[open] {
+  border-color: var(--cinnabar);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.vp-doc details.faq-item > summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  min-height: 48px;
+  padding: var(--sp-4) var(--sp-5);
+  cursor: pointer;
+  list-style: none;
+  color: var(--paper);
+  font-size: 1rem;
+  line-height: 1.5;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.vp-doc details.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.vp-doc details.faq-item > summary::after {
+  content: "+";
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--ink-400);
+  background: var(--ink-500);
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1;
+  transition: transform 0.25s ease, border-color 0.2s ease,
+    background-color 0.2s ease, color 0.2s ease;
+}
+
+.vp-doc details.faq-item > summary:hover {
+  background: var(--ink-700);
+}
+
+.vp-doc details.faq-item > summary:focus-visible {
+  outline: none;
+  box-shadow: inset var(--ring);
+}
+
+.vp-doc details.faq-item[open] > summary {
+  background: var(--ink-700);
+  border-bottom: 1px solid var(--ink-400);
+}
+
+.vp-doc details.faq-item[open] > summary::after {
+  transform: rotate(45deg);
+  border-color: var(--cinnabar);
+  background: var(--cinnabar);
+  color: #fff;
+}
+
+.vp-doc details.faq-item .faq-answer {
+  padding: var(--sp-4) var(--sp-5);
+  color: var(--paper-dim);
+  line-height: 1.75;
+}
+
+.vp-doc details.faq-item .faq-answer p {
+  margin: 0;
+}
+
+.vp-doc details.faq-item .faq-answer p + p {
+  margin-top: var(--sp-3);
+}
+
+.vp-doc details.faq-item .faq-answer strong {
+  color: var(--paper);
 }

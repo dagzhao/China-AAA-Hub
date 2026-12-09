@@ -16,6 +16,8 @@ keywords:
 
 <p><em>November 10, 2026 · Awards & Industry · 6 min read</em></p>
 
+> 🏆 **Results Update (Nov 11, 2026):** *Resident Evil Requiem* won Ultimate Game of the Year with **17%** of the public vote, while **Phantom Blade Zero** finished runner-up at **16%** — just one percentage point behind despite launching roughly two days before voting closed. **Most Wanted Game** went to *The Witcher 4* (*Black Myth: Zhong Kui* and *Tides of Annihilation* were both nominated). Next up: [The Game Awards 2026 — Phantom Blade Zero Earns 5 Nominations Including GOTY](/news/the-game-awards-2026-chinese-aaa-nominations).
+
 Chinese single-player blockbusters have secured an extraordinary double triumph on the international stage. In the official nominees roster for the **44th Golden Joystick Awards (2026)**, S-GAME's Unreal Engine 5 kungfupunk action RPG **Phantom Blade Zero** earned a coveted nomination for **Ultimate Game of the Year**, the show's top honor. Simultaneously, Game Science's upcoming dark mythological title **Black Myth: Zhong Kui** received a nomination for **Most Wanted Game**.
 
 <figure class="hero-figure">

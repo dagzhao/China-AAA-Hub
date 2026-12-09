@@ -31,10 +31,11 @@ Every major Chinese AAA game we track — released, launching and still in devel
 | **Lost Soul Aside** | Released | August 29, 2025 | PS5, PC |
 | **Where Winds Meet** | Live | November 14, 2025 (global) / December 27, 2024 (CN) | PC, PS5, mobile; Xbox Series X\|S June 8, 2026 |
 | **Phantom Blade Zero** | Released | **October 29, 2026** (Beijing; October 28 in the US) | PS5 (PS5 Pro enhanced), PC |
-| **Ballad of Antara** | In development | TBA (2026 reported) | PS5, PC, mobile |
+| **Showa American Story** | In development | **October 28, 2027** | PS5, PC |
 | **Tides of Annihilation** | In development | TBA (2027 reported) | PS5, Xbox Series X\|S, PC |
 | **Black Myth: Zhong Kui** | In development | TBA | PC, mainstream consoles |
 | **Project: The Perceiver** | In development | TBA | PS5, PC (unconfirmed) |
+| **Ballad of Antara** | Status unclear | TBA (official status silent) | PS5, PC, mobile |
 
 > Dates are official unless marked "reported". TBA means no official release date has been announced.
 >
@@ -61,13 +62,13 @@ Every major Chinese AAA game we track — released, launching and still in devel
 <a class="chronicle-card" href="./projects/yanyun">
   <span class="chronicle-status">🟢 Live</span>
   <h3>Where Winds Meet</h3>
-  <p>Open-world wuxia — 1st Anniversary 'Hutuo' arrives Nov 13.</p>
+  <p>TGA Best Mobile nominee · Free Jiangnan (Hangzhou) expansion launches Dec 25.</p>
 </a>
 
 <a class="chronicle-card" href="./projects/phantom-blade">
   <span class="chronicle-status">🟢 Released</span>
   <h3>Phantom Blade Zero</h3>
-  <p>Out now — 4M sold, 833K peak & Golden Joystick GOTY Nominee.</p>
+  <p>5 TGA 2026 nods (incl. GOTY) · Golden Joystick runner-up · DLC in development.</p>
 </a>
 
 <a class="chronicle-card" href="./projects/tides-of-annihilation">
@@ -89,10 +90,10 @@ Every major Chinese AAA game we track — released, launching and still in devel
 <div class="chronicle-grid">
 
 <div class="chronicle-card">
-  <span class="chronicle-status">🔜 UE5 Epic · TBA (2026 reported)</span>
-  <h3>Ballad of Antara (万物契约)</h3>
-  <p><strong>TipsWorks Studio / Infold Games · Fantasy Action RPG · PS5, PC, mobile</strong><br>
-  Unreal Engine 5 dark fantasy adventure from the creators of <em>Pascal's Wager</em>. Features dual-realm Para traversal, switchable Emissaries, and both solo and 3-player co-op.</p>
+  <span class="chronicle-status">🔜 Oct 28, 2027 · Confirmed</span>
+  <h3>Showa American Story (昭和米国物语)</h3>
+  <p><strong>NEKCOM Entertainment · Post-Apocalyptic Action RPG · PS5, PC</strong><br>
+  B-movie road-trip RPG set in an alternate-history US culturally colonized by 1980s Japan. Core content is complete; shifted to October 28, 2027 for final polish and optimization.</p>
 </div>
 
 <div class="chronicle-card">
@@ -100,6 +101,13 @@ Every major Chinese AAA game we track — released, launching and still in devel
   <h3>Project: The Perceiver (百面千相)</h3>
   <p><strong>Papergames (17ZHE Studio) · Open-World Wuxia RPG · PS5, PC (unconfirmed)</strong><br>
   Multi-platform open-world Chinese martial arts epic set in a turbulent dynastic era. Master diverse combat ideals by donning the masks of ancient masters.</p>
+</div>
+
+<div class="chronicle-card">
+  <span class="chronicle-status">⚪ Status Unclear · TBA</span>
+  <h3>Ballad of Antara (万物契约)</h3>
+  <p><strong>TipsWorks Studio / Infold Games · Fantasy Action RPG · PS5, PC, mobile</strong><br>
+  Unreal Engine 5 dark fantasy adventure from the creators of <em>Pascal's Wager</em>. Quiet throughout 2026 amid restructuring reports; no official cancellation or new release window has been announced.</p>
 </div>
 
 </div>

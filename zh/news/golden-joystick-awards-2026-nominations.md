@@ -15,6 +15,8 @@ keywords:
 
 <p><em>2026年11月10日 · 业界快讯 · 阅读约 6 分钟</em></p>
 
+> 🏆 **赛果更新（2026年11月11日）：** 终极年度游戏（Ultimate GOTY）由《生化危机9：安魂曲》（Resident Evil Requiem）以 **17%** 公众得票率夺冠，**《影之刃零》** 以 **16%** 斩获亚军，在发售距投票截止仅约两天的情况下仅差 1 个百分点；最受期待游戏由《巫师 4》（The Witcher 4）夺得（《黑神话：钟馗》与《湮灭之潮》均获提名）。最新动态见：[TGA 2026 提名与前瞻：《影之刃零》获年度游戏等 5 项重磅提名](/zh/news/the-game-awards-2026-chinese-aaa-nominations)。
+
 国产单机 3A 大作在国际舞台再度斩获重磅荣誉。在英国评选的 **第 44 届金摇杆奖（Golden Joystick Awards 2026）** 官方入围名单中，由灵游坊（S-GAME）研发的虚幻 5 武侠朋克动作单机《影之刃零》（Phantom Blade Zero）成功跻身含金量最高的 **「终极年度游戏」（Ultimate Game of the Year）12 强候选名单**。同时，游戏科学（Game Science）备受瞩目的神话新作《黑神话：钟馗》也正式入围 **「最受期待游戏」（Most Wanted Game）** 提名。
 
 <figure class="hero-figure">

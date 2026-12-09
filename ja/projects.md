@@ -30,10 +30,11 @@ keywords:
 | **ロストソウルアサイド** | 発売済み | 2025年8月29日 | PS5、PC |
 | **燕雲十六声** | 配信中 | 2025年11月14日（国際版）/ 2024年12月27日（中国版） | PC、PS5、モバイル；Xbox Series X\|S 2026年6月8日 |
 | **影之刃零** | 発売中 | **2026年10月29日**（北京時間；米国時間は10月28日） | PS5（PS5 Pro Enhanced 対応）、PC |
-| **バラッド オブ アンタラ** | 開発中 | 未定（2026年と報道） | PS5、PC、モバイル |
+| **昭和米国物語** | 開発中 | **2027年10月28日** | PS5、PC |
 | **Tides of Annihilation** | 開発中 | 未定（メディアは2027年と推測） | PS5、Xbox Series X\|S、PC |
 | **黒神話：鍾馗** | 開発中 | 未定 | PC、主要コンソール |
 | **百面千相** | 開発中 | 未定 | PS5、PC（未確認） |
+| **バラッド オブ アンタラ** | 状況不明 | 未定（2026年は続報なし） | PS5、PC、モバイル |
 
 > 「推測」と明記した場合を除き、日付は公式情報です。「未定」は公式の発売日が未発表であることを意味します。
 >
@@ -60,13 +61,13 @@ keywords:
 <a class="chronicle-card" href="./projects/yanyun">
   <span class="chronicle-status">🟢 配信中</span>
   <h3>風燕伝（燕雲十六声）</h3>
-  <p>オープンワールド武侠——1周年「滹沱戦役」11月13日配信。</p>
+  <p>TGA最優秀モバイル候補 · 12月25日に無料大型拡張「江南（杭州）」配信。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/phantom-blade">
   <span class="chronicle-status">🟢 発売中</span>
   <h3>ファントムブレイド ゼロ</h3>
-  <p>発売中——400万本突破・GJA年間最高賞GOTY候補。</p>
+  <p>TGA 2026でGOTY含む5部門候補 · GJA準優勝 · 新コンテンツ開発中。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/tides-of-annihilation">
@@ -88,10 +89,10 @@ keywords:
 <div class="chronicle-grid">
 
 <div class="chronicle-card">
-  <span class="chronicle-status">🔜 UE5ダークファンタジー · 未定（2026年と報道）</span>
-  <h3>バラッド オブ アンタラ（Ballad of Antara）</h3>
-  <p><strong>TipsWorks（Infold Games）· ダークファンタジーARPG · PS5、PC、モバイル</strong><br>
-  『パスカルズ・ウェイジャー』のTipsWorksが手掛けるUnreal Engine 5大作。現世と異界「パラ」を往来する探索、個性的な「使者」たちの切り替え、最大3人のマルチプレイに対応。</p>
+  <span class="chronicle-status">🔜 2027年10月28日 · 発売日決定</span>
+  <h3>昭和米国物語（Showa American Story）</h3>
+  <p><strong>NEKCOM Entertainment · 終末アクションRPG · PS5、PC</strong><br>
+  80年代の昭和日本文化に支配された異世界のアメリカを旅するB級映画風アクションRPG。主要コンテンツは完成しており、最終的な磨き上げのため2027年10月28日発売へ調整。</p>
 </div>
 
 <div class="chronicle-card">
@@ -99,6 +100,13 @@ keywords:
   <h3>百面千相（Project: The Perceiver）</h3>
   <p><strong>Papergames（17ZHE Studio）· オープンワールド武侠ARPG · PS5、PC（未確認）</strong><br>
   動乱の王朝を舞台にしたマルチプラットフォーム中式オープンワールド。「仮面」を通じて異なる武術の型や哲学を受け継ぎ、息詰まる剣戟と情緒豊かな江湖を描く。</p>
+</div>
+
+<div class="chronicle-card">
+  <span class="chronicle-status">⚪ 状況不明 · 未定</span>
+  <h3>バラッド オブ アンタラ（Ballad of Antara）</h3>
+  <p><strong>TipsWorks（Infold Games）· ダークファンタジーARPG · PS5、PC、モバイル</strong><br>
+  『パスカルズ・ウェイジャー』開発元のUnreal Engine 5大作。2026年は公式発表が途絶えチーム再編の噂も報じられているが、公式の中止発表や新たな発売時期は未定。</p>
 </div>
 
 </div>

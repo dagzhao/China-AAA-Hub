@@ -1,12 +1,14 @@
 ---
-title: "Phantom Blade Zero — Ultimate GOTY Nominee, 4M Sold & Guides"
-description: "Phantom Blade Zero's 2026 status: Golden Joystick Ultimate GOTY nomination, 4M sold in 72h, Donnie Yen hidden boss Mo Yuan, true ending guide & weapon tier list."
+title: "Phantom Blade Zero — 5 TGA 2026 Noms (GOTY), DLC Confirmed & Guides"
+description: "Phantom Blade Zero 2026 status: 5 TGA 2026 nominations incl. GOTY, Golden Joystick runner-up (16%), 95%+ Steam Overwhelmingly Positive, DLC in development, plus true ending & weapon guides."
 image: "/images/pbzero-1.jpg"
 date: 2026-02-05
 keywords:
   - Phantom Blade Zero
+  - The Game Awards 2026
+  - Phantom Blade Zero GOTY
   - Golden Joystick Awards 2026
-  - Ultimate Game of the Year
+  - Phantom Blade Zero DLC
   - Phantom Blade Zero true ending
   - weapon tier list
   - Donnie Yen hidden boss
@@ -16,7 +18,7 @@ keywords:
 
 # Phantom Blade Zero: Kung Fu Punk
 
-> 📰 **Latest:** [Golden Joystick Awards 2026: Phantom Blade Zero Nominated for Ultimate GOTY](/news/golden-joystick-awards-2026-nominations) · [4M Copies in 72 Hours](/news/phantom-blade-zero-4-million-milestone)
+> 📰 **Latest:** [The Game Awards 2026: Phantom Blade Zero Earns 5 Nominations Including GOTY](/news/the-game-awards-2026-chinese-aaa-nominations) · [Golden Joystick Awards 2026 Results](/news/golden-joystick-awards-2026-nominations) · [4M Copies in 72 Hours](/news/phantom-blade-zero-4-million-milestone)
 
 ## 1. Revenge in Despair: 66 Days to Live
 The protagonist, **Soul**, is framed for the murder of the Patriarch. Rescued by a mysterious healer but left with only 66 days to live, Soul must fight through the treacherous "Order" before his clock runs out.
@@ -203,13 +205,16 @@ Following its explosive opening week, global player queries on Google, Steam Com
 
 > 📰 Full roundup: [Phantom Blade Zero Surpasses 4M Copies in 72 Hours, Steam Peak Hits 833K](/news/phantom-blade-zero-4-million-milestone) · [Launch Day Recap](/news/phantom-blade-zero-launch-day)
 
-## 10. Golden Joystick Awards 2026: Ultimate Game of the Year Shortlist
+## 10. Awards & One-Month Milestone: 5 TGA 2026 Nominations, Golden Joystick Runner-Up & New Content Confirmed
 
-In November 2026, the 44th Golden Joystick Awards officially announced that **Phantom Blade Zero** earned a spot on the 12-game shortlist for **Ultimate Game of the Year**, the ceremony's highest competitive honor:
-- **Sole Chinese Single-Player Nominee:** Standing alongside top-tier global blockbusters, *Phantom Blade Zero* represents a monumental milestone for Chinese console and PC game development following its 4M-unit launch velocity.
-- **Critical Consensus:** Western and international outlets highlighted the game's lightning-fast parry response, rich wuxia punk aesthetic, and uncompromising 60 fps action delivery.
+Following its blockbuster October launch, *Phantom Blade Zero* has built one of the strongest awards-season and post-launch runs in Chinese single-player gaming history:
+- **The Game Awards 2026 (5 Nominations, Nov 18):** Nominated for **Game of the Year** (alongside *007 First Light*, *Control Resonant*, *Grand Theft Auto VI*, *Resident Evil Requiem*, and *The Legend of Zelda: Ocarina of Time*), **Best Game Direction**, **Best Art Direction**, **Best Score and Music** (composer **Caisheng Bo**), and **Best Action Game**. It also advanced from Round 1 (30 games) into the **Round 2 Top 10** of **Player's Voice** before falling just short of the final five. Winners are revealed live from Los Angeles on **December 10, 2026** (Opening Act **4:30 PM PT** / Dec 11 **08:30 CST**; main show **5:00 PM PT** / Dec 11 **09:00 CST**).
+- **Golden Joystick Awards 2026 (Runner-Up, Nov 11):** Finished **2nd** for **Ultimate Game of the Year** with **16%** of the public vote, trailing winner *Resident Evil Requiem* (17%) by just one percentage point despite launching on October 29 — roughly two days before voting closed.
+- **Steam Overwhelmingly Positive & 100K+ Daily Peaks (Late Nov):** One month post-launch, Steam reviews climbed to **Overwhelmingly Positive (~95%–97%)**, while daily peak concurrent player counts continued to exceed **100,000**.
+- **Optimization Patch 1.0304629 (Nov 27–28, ~7 GB):** Substantially lowered PC VRAM and system RAM usage (especially across snow environments and cinematics), refined low-terrain traversal and PC mouse lock-on sensitivity, introduced a **"Combat Assist"** settings group, and rebalanced the **Soft Snake Sword** and guard stance feel.
+- **New Content Confirmed & 2027 PS5 Disc Edition:** In a late-November one-month thank-you letter, creative director **Soulframe Liang** reported that first-month sales "far exceeded expectations" and officially confirmed that **new gameplay content and story expansions are actively in development** (format, pricing, and release window remain unannounced). S-GAME also confirmed a standalone **PS5 physical disc edition** slated for **2027**.
 
-> 📰 Read the full announcement: [Golden Joystick Awards 2026: Phantom Blade Zero Nominated for Ultimate GOTY](/news/golden-joystick-awards-2026-nominations)
+> 📰 Full coverage: [The Game Awards 2026: Phantom Blade Zero Earns 5 Nominations Including GOTY](/news/the-game-awards-2026-chinese-aaa-nominations) · [Golden Joystick Awards 2026 Coverage](/news/golden-joystick-awards-2026-nominations)
 
 ## 11. Frequently Asked Questions (FAQ)
 

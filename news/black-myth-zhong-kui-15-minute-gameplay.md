@@ -13,6 +13,29 @@ On **August 20, 2026**, the second anniversary of *Black Myth: Wukong*, Game Sci
 
 Two months later, it remains the most concrete look at Game Science's next game. Here is what the demo actually showed — and what it did not.
 
+## Watch the gameplay trailer
+
+<div style="position: relative; max-width: 900px; margin: 30px auto; border: 1px solid #333; border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; pointer-events: none; display: flex; justify-content: flex-end; align-items: flex-end; padding: 20px; opacity: 0.5;">
+    <span style="color: white; font-size: 14px; text-shadow: 1px 1px 2px #000; font-family: sans-serif;">china3agames.com</span>
+  </div>
+  <div style="position: relative; width: 100%; padding-bottom: 56.25%;">
+    <iframe
+      src="https://www.youtube.com/embed/oi2QgPH61JM"
+      title="Black Myth: Zhong Kui – 15 Minutes Gameplay Trailer"
+      frameborder="0"
+      loading="lazy"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+    ></iframe>
+  </div>
+</div>
+
+<p style="text-align: center; color: #888; font-size: 0.9em; margin-top: 6px; margin-bottom: 30px;">
+  <i>Black Myth: Zhong Kui – 15-Minute Gameplay Trailer (official YouTube video).</i>
+</p>
+
 ## Combat: from staff to sword
 
 The white-robed protagonist fights with a **single-handed sword**, a deliberate break from Wukong's staff. The core is **parry and deflect** rather than dodge-first combat; the team describes the rhythm as "receiving, neutralizing and releasing" an opponent's force.
@@ -57,7 +80,7 @@ Producer **Feng Ji** published a separate post on the studio's "ten working prin
 ## What has happened since
 
 - **August 10:** Yang Qi said the team will deliberately avoid **AI-generated content** in design and asset production, insisting on handcrafted work.
-- **September 25:** *Zhong Kui* was nominated for **Most Wanted Game** at the 2026 Golden Joystick Awards. Voting closes **October 23**; the ceremony is in London on **November 11**.
+- **September 25:** *Zhong Kui* was nominated for **Most Wanted Game** at the 2026 Golden Joystick Awards. Voting closed **October 23**; at the **November 11** ceremony in London, the award ultimately went to *The Witcher 4*.
 - **October 19:** Yang Qi posted a clay sculpture that fans linked to *The Boy and the Heron*, sparking a theory that the protagonist is Zhong Kui's friend **Du Ping**. Game Science has not responded.
 - **October 21:** 8082Audio founder **Li Jiaqi** said the score is still being polished; Feng Ji described it as feeling like "the exhaustion of middle age" — more relaxed and street-level than *Wukong*.
 
@@ -67,6 +90,7 @@ Game Science's official FAQ says even Feng Ji "doesn't know" yet. The game is a 
 
 ## Sources
 
+- [Official 15-minute gameplay demo (YouTube)](https://www.youtube.com/watch?v=oi2QgPH61JM)
 - [Official 15-minute gameplay demo (Bilibili)](https://www.bilibili.com/video/BV1kS8H6VERt/)
 - [Xinhua report](https://app.xinhuanet.com/news/article.html?articleId=20260820209bfadd6b3c45139b320ed1ef106349)
 - [36Kr analysis and metrics](https://www.36kr.com/p/3947276220988808)

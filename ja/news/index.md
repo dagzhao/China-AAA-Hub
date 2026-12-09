@@ -10,10 +10,22 @@ image: "/images/zhongkui-04.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-nominations">
+  <span class="chronicle-status">12月9日 · TGA 2026</span>
+  <h3>TGA 2026：『影之刃零』GOTY含む5部門選出</h3>
+  <p>GJA準優勝（16%）に続きTGA決戦へ。Steam好評率95%超・新コンテンツ開発中。『風燕伝』も最優秀モバイル候補。</p>
+</a>
+
+<a class="chronicle-card" href="./where-winds-meet-beyond-showcase-jiangnan-2026">
+  <span class="chronicle-status">12月6日 · 風燕伝</span>
+  <h3>「Beyond」発表会：12月25日に江南無料拡張</h3>
+  <p>杭州の大型エリアがクリスマス無料配信、ミシェル・ヨー参加や2027年大型コラボ、DLSS 5実装を発表。</p>
+</a>
+
 <a class="chronicle-card" href="./golden-joystick-awards-2026-nominations">
-  <span class="chronicle-status">11月10日 · 業界速報</span>
-  <h3>2026年GJAダブルノミネート</h3>
-  <p>『ファントムブレイド ゼロ』がGOTY候補12選に選出、『黒神話：鐘馗』は最優秀期待作へ。</p>
+  <span class="chronicle-status">11月11日 · 業界速報</span>
+  <h3>2026年GJA結果発表</h3>
+  <p>『ファントムブレイド ゼロ』が16%の得票でGOTY準優勝、『黒神話：鍾馗』は最優秀期待作にノミネート。</p>
 </a>
 
 <a class="chronicle-card" href="./phantom-blade-zero-4-million-milestone">

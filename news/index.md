@@ -10,10 +10,22 @@ Running coverage of the six Chinese AAA titles we track. Each story links back t
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-nominations">
+  <span class="chronicle-status">Dec 9 · TGA 2026</span>
+  <h3>TGA 2026: Phantom Blade Zero Earns 5 Nods</h3>
+  <p>GOTY shortlist, Golden Joystick runner-up (16%), 95%+ Steam reviews and new content in development; Where Winds Meet up for Best Mobile.</p>
+</a>
+
+<a class="chronicle-card" href="./where-winds-meet-beyond-showcase-jiangnan-2026">
+  <span class="chronicle-status">Dec 6 · Where Winds Meet</span>
+  <h3>Beyond Showcase: Free Jiangnan Dec 25</h3>
+  <p>Hangzhou launches Christmas Day alongside Michelle Yeoh's 2027 collaboration, DLSS 5 live, and major crossovers.</p>
+</a>
+
 <a class="chronicle-card" href="./golden-joystick-awards-2026-nominations">
-  <span class="chronicle-status">Nov 10 · Awards</span>
+  <span class="chronicle-status">Nov 11 · Awards</span>
   <h3>Golden Joystick Awards 2026</h3>
-  <p>Phantom Blade Zero shortlisted for Ultimate GOTY; Zhong Kui nominated for Most Wanted.</p>
+  <p>Phantom Blade Zero finishes Ultimate GOTY runner-up with 16% of the vote; Zhong Kui nominated for Most Wanted.</p>
 </a>
 
 <a class="chronicle-card" href="./phantom-blade-zero-4-million-milestone">

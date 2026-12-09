@@ -42,7 +42,7 @@ image: "/images/wukong-2.jpg"
 
 <div class="special-sections">
 
-<div class="project-card-custom">
+<div class="project-card-custom upcoming">
   <div class="card-content">
     <h3>Black Myth: Zhong Kui
     <span class="badge-upcoming">In Development</span>
@@ -59,7 +59,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>Phantom Blade Zero</h3>
-    <p>The ultimate "Kungfupunk" action is out now — surpassing 4 million copies in 72 hours with an 833,000 Steam weekend peak. Experience razor-sharp parrying and brutal martial arts in the shadows of the Order.</p>
+    <p>Out now and nominated for 5 awards at The Game Awards 2026 (including Game of the Year) after finishing Golden Joystick Ultimate GOTY runner-up. 4M+ sold in 72h, 95%+ Steam reviews, and new content in development.</p>
     <div class="image-row">
       <img src="/images/pbzero-1.jpg" alt="Phantom Blade Zero Combat Closeup" loading="lazy"/>
       <img src="/images/pbzero-2.jpg" alt="Phantom Blade Zero Stylized Art" loading="lazy"/>
@@ -95,7 +95,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>Where Winds Meet</h3>
-    <p>An open-world martial arts game set in the Five Dynasties and Ten Kingdoms era. No sects, no rules—forge your own path and redefine the true laws of Jianghu survival.</p>
+    <p>Open-world wuxia epic with 100M+ players and a TGA 2026 Best Mobile Game nomination. Following Hutuo Battlefield and DLSS 5, the free Jiangnan expansion (Hangzhou) arrives Dec 25 alongside a 2027 Michelle Yeoh collaboration.</p>
     <div class="image-row">
       <img src="/images/yanyun-1.jpg" alt="Where Winds Meet Landscape" loading="lazy"/>
       <img src="/images/yanyun-2.jpg" alt="Where Winds Meet Combat Scene" loading="lazy"/>
@@ -104,7 +104,7 @@ image: "/images/wukong-2.jpg"
   </div>
 </div>
 
-<div class="project-card-custom">
+<div class="project-card-custom upcoming">
   <div class="card-content">
     <h3>Tides of Annihilation
     <span class="badge-upcoming">In Development</span>
@@ -126,10 +126,22 @@ image: "/images/wukong-2.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="/news/the-game-awards-2026-chinese-aaa-nominations">
+  <span class="chronicle-status">Dec 9 · TGA 2026</span>
+  <h3>TGA 2026: Phantom Blade Zero Earns 5 Nods</h3>
+  <p>GOTY shortlist, Golden Joystick runner-up (16%), 95%+ Steam reviews and new content in development; Where Winds Meet up for Best Mobile.</p>
+</a>
+
+<a class="chronicle-card" href="/news/where-winds-meet-beyond-showcase-jiangnan-2026">
+  <span class="chronicle-status">Dec 6 · Where Winds Meet</span>
+  <h3>Beyond Showcase: Free Jiangnan Dec 25</h3>
+  <p>Hangzhou launches Christmas Day with 15,000+ NPCs, Michelle Yeoh joins for 2027, and DLSS 5 is now live worldwide.</p>
+</a>
+
 <a class="chronicle-card" href="/news/golden-joystick-awards-2026-nominations">
-  <span class="chronicle-status">Nov 10 · Awards</span>
-  <h3>Golden Joystick Awards 2026</h3>
-  <p>Phantom Blade Zero shortlisted for Ultimate GOTY; Zhong Kui nominated for Most Wanted.</p>
+  <span class="chronicle-status">Nov 11 · Awards</span>
+  <h3>Golden Joystick Awards 2026 Results</h3>
+  <p>Phantom Blade Zero takes Ultimate GOTY runner-up with 16% of the public vote; Zhong Kui shortlisted for Most Wanted.</p>
 </a>
 
 <a class="chronicle-card" href="/news/phantom-blade-zero-4-million-milestone">
@@ -138,21 +150,11 @@ image: "/images/wukong-2.jpg"
   <p>Over 1B RMB in revenue, recouping budget in 3 days; Steam weekend peak hits 833K.</p>
 </a>
 
-<a class="chronicle-card" href="/news/phantom-blade-zero-launch-day">
-  <span class="chronicle-status">Oct 30 · Phantom Blade Zero</span>
-  <h3>Launch Day: 720K Steam Peak</h3>
-  <p>A No. 15 all-time peak, 83% reviews, the 5GB patch and the driver rollback.</p>
-</a>
-
-<a class="chronicle-card" href="/news/black-myth-zhong-kui-15-minute-gameplay">
-  <span class="chronicle-status">Oct 21 · Black Myth: Zhong Kui</span>
-  <h3>Zhong Kui's 15-Minute Gameplay</h3>
-  <p>Sword combat, possession and the Great Clam Lord.</p>
-</a>
-
 </div>
 
-[All game updates →](/news/)
+<div class="section-more">
+  <a href="/news/" class="section-more-link">All game updates →</a>
+</div>
 
 ---
 

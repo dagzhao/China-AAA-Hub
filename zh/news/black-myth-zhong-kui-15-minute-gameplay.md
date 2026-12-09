@@ -13,6 +13,29 @@ date: 2026-10-21
 
 两个月过去，这仍是外界了解游戏科学下一部作品最具体的材料。以下是这支实机真正展示的内容——以及它没有展示的东西。
 
+## 观看实机演示预告片
+
+<div style="position: relative; max-width: 900px; margin: 30px auto; border: 1px solid #333; border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; pointer-events: none; display: flex; justify-content: flex-end; align-items: flex-end; padding: 20px; opacity: 0.5;">
+    <span style="color: white; font-size: 14px; text-shadow: 1px 1px 2px #000; font-family: sans-serif;">china3agames.com</span>
+  </div>
+  <div style="position: relative; width: 100%; padding-bottom: 56.25%;">
+    <iframe
+      src="https://www.youtube.com/embed/oi2QgPH61JM"
+      title="黑神话：钟馗 – 15 分钟实机演示预告片"
+      frameborder="0"
+      loading="lazy"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+    ></iframe>
+  </div>
+</div>
+
+<p style="text-align: center; color: #888; font-size: 0.9em; margin-top: 6px; margin-bottom: 30px;">
+  <i>《黑神话：钟馗》15 分钟实机演示预告片（YouTube 官方视频）。</i>
+</p>
+
 ## 战斗：从棍到剑
 
 白衣主角改用**单手剑**，有意区别于悟空的棍法。核心是**格挡/弹反**而非闪避流，官方形容其节奏为“接、化、发”——借对手的力，再还回去。
@@ -67,6 +90,7 @@ date: 2026-10-21
 
 ## 来源
 
+- [官方 15 分钟实机（YouTube）](https://www.youtube.com/watch?v=oi2QgPH61JM)
 - [官方 15 分钟实机（B站）](https://www.bilibili.com/video/BV1kS8H6VERt/)
 - [新华网报道](https://app.xinhuanet.com/news/article.html?articleId=20260820209bfadd6b3c45139b320ed1ef106349)
 - [36氪：传播数据与解析](https://www.36kr.com/p/3947276220988808)

@@ -41,14 +41,14 @@ The game is built around two ideas: a **post-apocalyptic London** where Arthuria
 
 ## 3. Release date: still TBA
 
-As of **October 21, 2026**, there is **no official release date**. At Gamescom 2026, director **Ary Chen** declined to give a date, a playtime figure or a boss count, saying development was still ongoing and the team was gathering feedback.
+As of **December 2026**, there is **no official release date**. At Gamescom 2026, director **Ary Chen** declined to give a date, a playtime figure or a boss count, saying development was still ongoing and the team was gathering feedback.
 
 - At the **February 2025 announcement**, the official window was **2026**.
-- Some storefronts list **October 29, 2026** — this is a **placeholder date**, not an official release date. It happens to coincide with *Phantom Blade Zero*.
+- Some storefronts previously listed **October 29, 2026** — this was only a **placeholder date**, not an official release date. It happened to coincide with *Phantom Blade Zero*.
 - Media speculation now mostly points to **2027**; IGN and Push Square both say "not before 2027."
 - Wishlisting is open on PS5, Xbox Series X|S, Steam and Epic Games Store.
 - **Xbox Play Anywhere** is confirmed for the Xbox version.
-- There is **no public demo download**. The 45-minute demo is available at events only, including **Beijing Fusion on October 24–25, 2026** (Booth A06).
+- There is **no public demo download**. The 45-minute demo has been available at offline events only, including **Beijing Fusion on October 24–25, 2026** (Booth A06), where the hands-on showcase ran smoothly.
 
 Treat any specific date you see online as unconfirmed unless it comes from Eclipse Glow Games.
 
@@ -119,9 +119,10 @@ The game is part of a wider wave of Chinese single-player AAA projects — along
 | **August 15–16, 2026** | First 1,000-player hands-on event in Chengdu |
 | **August 25, 2026** | "Beneath the Veil" story trailer at Gamescom Opening Night Live |
 | **August 26–30, 2026** | First European public demo; wins "Most Epic" at Gamescom Awards |
-| **September 25, 2026** | Nominated for Golden Joystick "Most Wanted Game" (voting closes October 23) |
+| **September 25, 2026** | Nominated for Golden Joystick "Most Wanted Game" (award ultimately went to *The Witcher 4* on November 11) |
 | **October 21, 2026** | Release date still TBA; the Oct 29 store date is a placeholder |
-| **October 24–25, 2026** | Beijing Fusion demo at Booth A06, with producer Fu Kun attending |
+| **October 24–25, 2026** | Held a 45-minute offline demo at Beijing Fusion (Booth A06), with producer Fu Kun attending |
+| **December 2026** | Official release date remains **TBA**; the game maintains strong wishlist momentum heading into year-end, with most media projecting a **2027** launch |
 
 ## 10. Videos
 

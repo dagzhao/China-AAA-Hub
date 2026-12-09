@@ -42,7 +42,7 @@ image: "/images/wukong-2.jpg"
 
 <div class="special-sections">
 
-<div class="project-card-custom">
+<div class="project-card-custom upcoming">
   <div class="card-content">
     <h3>
     黒神話：鍾馗 (Black Myth: Zhong Kui)
@@ -60,7 +60,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>影之刃零 (Phantom Blade Zero)</h3>
-    <p>「武侠パンク」究極のアクションが発売中——発売72時間で400万本突破、Steam開幕週末同接83.3万人。影の組織が暗躍する世界で、ハイスピードな白刃受け流しと殺戮の美学を体験する。</p>
+    <p>GJA 2026 GOTY準優勝（16%）に続き、The Game Awards 2026でGOTY含む5部門ノミネート。発売72時間で400万本突破、Steam好評率95%超、新コンテンツ開発中。</p>
     <div class="image-row">
       <img src="/images/pbzero-1.jpg" alt="影之刃零の戦闘クローズアップ" loading="lazy"/>
       <img src="/images/pbzero-2.jpg" alt="影之刃零のスタイルアート" loading="lazy"/>
@@ -96,7 +96,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>風燕伝（燕雲十六声）</h3>
-    <p>五代十国時代を舞台にしたオープンワールド武侠。門派に囚われず、自由気ままに、真の武侠サバイバルを再構築する。</p>
+    <p>登録プレイヤー1億人突破・TGA 2026最優秀モバイル候補。「滹沱戦役」とDLSS 5に続き、12月25日に大型拡張「江南（杭州）」を無料配信。2027年はミシェル・ヨーとコラボ。</p>
     <div class="image-row">
       <img src="/images/yanyun-1.jpg" alt="燕雲の風景" loading="lazy"/>
       <img src="/images/yanyun-2.jpg" alt="燕雲の戦闘シーン" loading="lazy"/>
@@ -105,7 +105,7 @@ image: "/images/wukong-2.jpg"
   </div>
 </div>
 
-<div class="project-card-custom">
+<div class="project-card-custom upcoming">
   <div class="card-content">
     <h3>Tides of Annihilation
     <span class="badge-upcoming">開発中</span>
@@ -127,10 +127,22 @@ image: "/images/wukong-2.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="/ja/news/the-game-awards-2026-chinese-aaa-nominations">
+  <span class="chronicle-status">12月9日 · TGA 2026</span>
+  <h3>TGA 2026：『影之刃零』GOTY含む5部門選出</h3>
+  <p>GJA準優勝（16%）に続きTGA決戦へ。Steam好評率95%超・新コンテンツ開発中。『風燕伝』も最優秀モバイル候補。</p>
+</a>
+
+<a class="chronicle-card" href="/ja/news/where-winds-meet-beyond-showcase-jiangnan-2026">
+  <span class="chronicle-status">12月6日 · 風燕伝</span>
+  <h3>「Beyond」発表会：12月25日に江南無料拡張</h3>
+  <p>杭州の大型エリアがクリスマス無料配信、ミシェル・ヨー参加や2027年大型コラボ、DLSS 5実装を発表。</p>
+</a>
+
 <a class="chronicle-card" href="/ja/news/golden-joystick-awards-2026-nominations">
-  <span class="chronicle-status">11月10日 · 業界速報</span>
-  <h3>2026年GJAダブルノミネート</h3>
-  <p>『ファントムブレイド ゼロ』がGOTY候補12選に選出、『黒神話：鐘馗』は最優秀期待作へ。</p>
+  <span class="chronicle-status">11月11日 · 業界速報</span>
+  <h3>2026年GJA結果発表</h3>
+  <p>『ファントムブレイド ゼロ』が16%の得票でGOTY準優勝、『黒神話：鍾馗』は最優秀期待作にノミネート。</p>
 </a>
 
 <a class="chronicle-card" href="/ja/news/phantom-blade-zero-4-million-milestone">
@@ -139,21 +151,11 @@ image: "/images/wukong-2.jpg"
   <p>売上10億元超で3日で開発費回収、Steam開幕週末ピーク83.3万人。</p>
 </a>
 
-<a class="chronicle-card" href="/ja/news/phantom-blade-zero-launch-day">
-  <span class="chronicle-status">10月30日 · 影之刃零</span>
-  <h3>発売初日：Steamピーク72万</h3>
-  <p>歴代15位、好評価率83%、5GBパッチとドライバー巻き戻し。</p>
-</a>
-
-<a class="chronicle-card" href="/ja/news/black-myth-zhong-kui-15-minute-gameplay">
-  <span class="chronicle-status">10月21日 · 黒神話：鍾馗</span>
-  <h3>鍾馗 15分実機の解説</h3>
-  <p>剣のパリィ、鬼の憑依、大蚌真君。</p>
-</a>
-
 </div>
 
-[すべての最新情報 →](/ja/news/)
+<div class="section-more">
+  <a href="/ja/news/" class="section-more-link">すべての最新情報 →</a>
+</div>
 
 ---
 
