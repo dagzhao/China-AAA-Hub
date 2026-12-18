@@ -10,6 +10,12 @@ image: "/images/zhongkui-04.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-winners">
+  <span class="chronicle-status is-gold">🏆 12月18日 · TGA 2026 赛果</span>
+  <h3>TGA 2026：《影之刃零》与《燕云》双冠</h3>
+  <p>分获最佳动作与最佳移动大奖，梁其伟感言刷屏；Steam 大奖提名揭晓，《悟空》冬促重返 7 折。</p>
+</a>
+
 <a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-nominations">
   <span class="chronicle-status">12月9日 · TGA 2026</span>
   <h3>TGA 2026：《影之刃零》获年度游戏等 5 项提名</h3>

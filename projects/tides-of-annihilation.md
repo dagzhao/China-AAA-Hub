@@ -122,7 +122,7 @@ The game is part of a wider wave of Chinese single-player AAA projects — along
 | **September 25, 2026** | Nominated for Golden Joystick "Most Wanted Game" (award ultimately went to *The Witcher 4* on November 11) |
 | **October 21, 2026** | Release date still TBA; the Oct 29 store date is a placeholder |
 | **October 24–25, 2026** | Held a 45-minute offline demo at Beijing Fusion (Booth A06), with producer Fu Kun attending |
-| **December 2026** | Official release date remains **TBA**; the game maintains strong wishlist momentum heading into year-end, with most media projecting a **2027** launch |
+| **December 2026** | Absent from TGA 2026; official release date remains **TBA** (most media project **2027**). According to reports sparked by behind-the-scenes posts from voice actress Angela Sant'Albano, the game is reportedly lined up for the **January 2027 New Game+ Showcase** (not yet officially confirmed) |
 
 ## 10. Videos
 

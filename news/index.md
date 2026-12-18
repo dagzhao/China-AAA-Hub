@@ -10,6 +10,12 @@ Running coverage of the six Chinese AAA titles we track. Each story links back t
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-winners">
+  <span class="chronicle-status is-gold">🏆 Dec 18 · TGA 2026 Winners</span>
+  <h3>TGA 2026: Phantom Blade Zero & Where Winds Meet Win</h3>
+  <p>Best Action & Best Mobile trophies, Soulframe's speech, Steam Awards 2026 finalists, and Wukong's 30% off Winter Sale.</p>
+</a>
+
 <a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-nominations">
   <span class="chronicle-status">Dec 9 · TGA 2026</span>
   <h3>TGA 2026: Phantom Blade Zero Earns 5 Nods</h3>

@@ -62,13 +62,13 @@ Every major Chinese AAA game we track — released, launching and still in devel
 <a class="chronicle-card" href="./projects/yanyun">
   <span class="chronicle-status">🟢 Live</span>
   <h3>Where Winds Meet</h3>
-  <p>TGA Best Mobile nominee · Free Jiangnan (Hangzhou) expansion launches Dec 25.</p>
+  <p>TGA 2026 Best Mobile Game winner · Free Jiangnan (Hangzhou) expansion launches Dec 25.</p>
 </a>
 
 <a class="chronicle-card" href="./projects/phantom-blade">
   <span class="chronicle-status">🟢 Released</span>
   <h3>Phantom Blade Zero</h3>
-  <p>5 TGA 2026 nods (incl. GOTY) · Golden Joystick runner-up · DLC in development.</p>
+  <p>TGA 2026 Best Action Game winner · Steam Awards GOTY finalist · DLC in development.</p>
 </a>
 
 <a class="chronicle-card" href="./projects/tides-of-annihilation">

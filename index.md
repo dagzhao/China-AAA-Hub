@@ -38,6 +38,15 @@ image: "/images/wukong-2.jpg"
 ---
 <main>
 
+<a class="award-spotlight" href="/news/the-game-awards-2026-chinese-aaa-winners">
+  <div class="award-spotlight-body">
+    <span class="award-spotlight-pill">🏆 TGA 2026 Double Win · Dec 18 Update</span>
+    <p class="award-spotlight-title">Phantom Blade Zero Wins Best Action · Where Winds Meet Wins Best Mobile</p>
+    <p class="award-spotlight-desc">Two major trophies for Chinese AAA at The Game Awards 2026, plus Steam Awards finalists and Black Myth: Wukong's 30% off Winter Sale.</p>
+  </div>
+  <span class="award-spotlight-cta">Read full recap →</span>
+</a>
+
 ## 🎮 Games Showcase
 
 <div class="special-sections">
@@ -59,7 +68,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>Phantom Blade Zero</h3>
-    <p>Out now and nominated for 5 awards at The Game Awards 2026 (including Game of the Year) after finishing Golden Joystick Ultimate GOTY runner-up. 4M+ sold in 72h, 95%+ Steam reviews, and new content in development.</p>
+    <p>Winner of Best Action Game at The Game Awards 2026 (5 nominations incl. GOTY) and a 2026 Steam Awards GOTY finalist. 4M+ sold in 72h, 95%+ Steam reviews, and new content in development.</p>
     <div class="image-row">
       <img src="/images/pbzero-1.jpg" alt="Phantom Blade Zero Combat Closeup" loading="lazy"/>
       <img src="/images/pbzero-2.jpg" alt="Phantom Blade Zero Stylized Art" loading="lazy"/>
@@ -95,7 +104,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>Where Winds Meet</h3>
-    <p>Open-world wuxia epic with 100M+ players and a TGA 2026 Best Mobile Game nomination. Following Hutuo Battlefield and DLSS 5, the free Jiangnan expansion (Hangzhou) arrives Dec 25 alongside a 2027 Michelle Yeoh collaboration.</p>
+    <p>Winner of Best Mobile Game at The Game Awards 2026 with 100M+ players. Following Hutuo Battlefield and DLSS 5, the free Jiangnan expansion (Hangzhou, with Tim Yip) arrives Dec 25 ahead of Michelle Yeoh's 2027 collaboration.</p>
     <div class="image-row">
       <img src="/images/yanyun-1.jpg" alt="Where Winds Meet Landscape" loading="lazy"/>
       <img src="/images/yanyun-2.jpg" alt="Where Winds Meet Combat Scene" loading="lazy"/>
@@ -126,6 +135,12 @@ image: "/images/wukong-2.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="/news/the-game-awards-2026-chinese-aaa-winners">
+  <span class="chronicle-status is-gold">🏆 Dec 18 · TGA 2026 Winners</span>
+  <h3>TGA 2026: Phantom Blade Zero & Where Winds Meet Win</h3>
+  <p>Best Action & Best Mobile trophies, Soulframe's viral speech, Steam Awards 2026 finalists, and Wukong's 30% off Winter Sale.</p>
+</a>
+
 <a class="chronicle-card" href="/news/the-game-awards-2026-chinese-aaa-nominations">
   <span class="chronicle-status">Dec 9 · TGA 2026</span>
   <h3>TGA 2026: Phantom Blade Zero Earns 5 Nods</h3>
@@ -142,12 +157,6 @@ image: "/images/wukong-2.jpg"
   <span class="chronicle-status">Nov 11 · Awards</span>
   <h3>Golden Joystick Awards 2026 Results</h3>
   <p>Phantom Blade Zero takes Ultimate GOTY runner-up with 16% of the public vote; Zhong Kui shortlisted for Most Wanted.</p>
-</a>
-
-<a class="chronicle-card" href="/news/phantom-blade-zero-4-million-milestone">
-  <span class="chronicle-status">Nov 2 · Phantom Blade Zero</span>
-  <h3>4 Million Copies in 72 Hours</h3>
-  <p>Over 1B RMB in revenue, recouping budget in 3 days; Steam weekend peak hits 833K.</p>
 </a>
 
 </div>

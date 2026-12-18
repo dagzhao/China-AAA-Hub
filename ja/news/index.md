@@ -10,6 +10,12 @@ image: "/images/zhongkui-04.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-winners">
+  <span class="chronicle-status is-gold">🏆 12月18日 · TGA 2026 結果</span>
+  <h3>TGA 2026：『影之刃零』＆『風燕伝』2冠達成</h3>
+  <p>最優秀アクション＆モバイル制覇、梁其偉氏の名スピーチ、Steamアワード候補、『悟空』冬セール30%オフ。</p>
+</a>
+
 <a class="chronicle-card" href="./the-game-awards-2026-chinese-aaa-nominations">
   <span class="chronicle-status">12月9日 · TGA 2026</span>
   <h3>TGA 2026：『影之刃零』GOTY含む5部門選出</h3>

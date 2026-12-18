@@ -17,6 +17,8 @@ keywords:
 
 <p><em>December 9, 2026 · Awards & Industry · 7 min read</em></p>
 
+> 🏆 **Update (Dec 18, 2026):** The Game Awards 2026 results are in — **Phantom Blade Zero** won **Best Action Game** and **Where Winds Meet** won **Best Mobile Game**. Read the full [TGA 2026 Winners & Steam Winter Sale report](/news/the-game-awards-2026-chinese-aaa-winners).
+
 Chinese games head into **The Game Awards 2026** with historic momentum. Announced on **November 18, 2026**, the official nominee list puts S-GAME's Unreal Engine 5 kungfupunk action RPG **Phantom Blade Zero** in contention across **five major categories**, headlined by **Game of the Year**, while Everstone Studio's wuxia open-world title **Where Winds Meet** earned a nod for **Best Mobile Game**. The nominations cap off a milestone November that also saw *Phantom Blade Zero* finish runner-up for Ultimate Game of the Year at the 44th Golden Joystick Awards, climb to Overwhelmingly Positive on Steam, and confirm new post-launch content in active development.
 
 <figure class="hero-figure">

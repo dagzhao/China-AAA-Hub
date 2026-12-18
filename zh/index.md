@@ -39,6 +39,15 @@ image: "/images/wukong-2.jpg"
 
 <main>
 
+<a class="award-spotlight" href="/zh/news/the-game-awards-2026-chinese-aaa-winners">
+  <div class="award-spotlight-body">
+    <span class="award-spotlight-pill">🏆 TGA 2026 双冠捷报 · 12月18日更新</span>
+    <p class="award-spotlight-title">《影之刃零》斩获最佳动作游戏 · 《燕云十六声》夺得最佳移动游戏</p>
+    <p class="award-spotlight-desc">国产 3A 在 TGA 2026 双线登顶，附 2026 Steam 大奖最终提名与《黑神话：悟空》冬促 7 折史低汇总。</p>
+  </div>
+  <span class="award-spotlight-cta">查看完整赛果 →</span>
+</a>
+
 ## 🎮 游戏展示 (Games)
 
 <div class="special-sections">
@@ -60,7 +69,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>影之刃零 (Phantom Blade Zero)</h3>
-    <p>斩获 2026 金摇杆年度游戏亚军，并入围 TGA 2026 年度最佳游戏等 5 项大奖。72 小时销量破 400 万、Steam 好评率升至 95%+，官方已确认新内容正在开发中。</p>
+    <p>斩获 TGA 2026 最佳动作游戏（入围年度最佳游戏等 5 项大奖），并入围 2026 Steam 大奖年度最佳游戏。72 小时销量破 400 万、Steam 好评率 95%+，新内容确认开发中。</p>
     <div class="image-row">
       <img loading="lazy" src="/images/pbzero-1.jpg" alt="PBZ Combat" />
       <img loading="lazy" src="/images/pbzero-2.jpg" alt="PBZ Style" />
@@ -96,7 +105,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>燕云十六声 (Where Winds Meet)</h3>
-    <p>全球注册玩家破亿并入围 TGA 2026 最佳移动游戏。继「滹沱战场」与 DLSS 5 实装后，12 月 25 日全球免费上线江南/杭州大地图，杨紫琼重磅加盟 2027 合作。</p>
+    <p>斩获 TGA 2026 最佳移动游戏、全球注册玩家破亿。继「滹沱战场」与 DLSS 5 实装后，12 月 25 日全球免费上线江南/杭州大地图（叶锦添参与美术设计），杨紫琼加盟 2027 合作。</p>
     <div class="image-row">
       <img loading="lazy" src="/images/yanyun-1.jpg" alt="Yanyun Landscape" />
       <img loading="lazy" src="/images/yanyun-2.jpg" alt="Yanyun Action" />
@@ -127,6 +136,12 @@ image: "/images/wukong-2.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="/zh/news/the-game-awards-2026-chinese-aaa-winners">
+  <span class="chronicle-status is-gold">🏆 12月18日 · TGA 2026 赛果</span>
+  <h3>TGA 2026：《影之刃零》与《燕云》双冠</h3>
+  <p>分获最佳动作与最佳移动大奖，梁其伟感言刷屏；Steam 大奖提名揭晓，《悟空》冬促重返 7 折。</p>
+</a>
+
 <a class="chronicle-card" href="/zh/news/the-game-awards-2026-chinese-aaa-nominations">
   <span class="chronicle-status">12月9日 · TGA 2026</span>
   <h3>TGA 2026：《影之刃零》获年度游戏等 5 项提名</h3>
@@ -143,12 +158,6 @@ image: "/images/wukong-2.jpg"
   <span class="chronicle-status">11月11日 · 业界快讯</span>
   <h3>2026 金摇杆奖赛果揭晓</h3>
   <p>《影之刃零》以 16% 得票率斩获年度终极游戏亚军，《黑神话：钟馗》入围最受期待。</p>
-</a>
-
-<a class="chronicle-card" href="/zh/news/phantom-blade-zero-4-million-milestone">
-  <span class="chronicle-status">11月2日 · 影之刃零</span>
-  <h3>72 小时销量破 400 万份</h3>
-  <p>全平台销售额破 10 亿元三天回本，Steam 首周末峰值达 83.3 万。</p>
 </a>
 
 </div>

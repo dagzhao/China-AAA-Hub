@@ -62,13 +62,13 @@ keywords:
 <a class="chronicle-card" href="./projects/yanyun">
   <span class="chronicle-status">🟢 已上线</span>
   <h3>燕云十六声</h3>
-  <p>TGA 最佳移动游戏提名 · 12 月 25 日全球免费上线江南（杭州）大地图。</p>
+  <p>TGA 2026 最佳移动游戏得主 · 12 月 25 日全球免费上线江南（杭州）大地图。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/phantom-blade">
   <span class="chronicle-status">🟢 已发售</span>
   <h3>影之刃零</h3>
-  <p>TGA 2026 五项提名（含年度游戏）· 金摇杆亚军 · 新内容确认开发中。</p>
+  <p>TGA 2026 最佳动作游戏得主 · Steam 年度游戏最终提名 · 新内容开发中。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/tides-of-annihilation">

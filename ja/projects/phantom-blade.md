@@ -1,6 +1,6 @@
 ---
-title: "『ファントムブレイド ゼロ』— TGA 2026 GOTY含む5部門ノミネート・GJA準優勝・DLC開発中＆攻略ガイド"
-description: "『ファントムブレイド ゼロ』2026年12月最新状況：TGA 2026 GOTY含む5部門ノミネート、GJA準優勝（16%）、Steam圧倒的に好評95%+、新コンテンツ開発中、真エンド・武器Tier表。"
+title: "『ファントムブレイド ゼロ』— TGA 2026 最優秀アクション受賞・Steamアワード最終候補＆攻略ガイド"
+description: "『ファントムブレイド ゼロ』2026年12月最新状況：TGA 2026 Best Action Game受賞（GOTY含む5部門選出）、Steamアワード2026 GOTY最終候補、Steam圧倒的に好評95%+、新コンテンツ開発中、真エンド・武器Tier表。"
 image: "/images/pbzero-1.jpg"
 date: 2026-02-05
 keywords:
@@ -19,7 +19,7 @@ keywords:
 
 # 影之刃零：武侠パンク (Kung Fu Punk)
 
-> 📰 **最新:** [TGA 2026 ノミネート＆見どころ：『ファントムブレイド ゼロ』がGOTY含む5部門選出](/ja/news/the-game-awards-2026-chinese-aaa-nominations) · [2026年GJA結果まとめ](/ja/news/golden-joystick-awards-2026-nominations) · [72時間で400万本突破](/ja/news/phantom-blade-zero-4-million-milestone)
+> 📰 **最新:** [TGA 2026 結果発表：『影之刃零』最優秀アクション賞受賞](/ja/news/the-game-awards-2026-chinese-aaa-winners) · [2026年GJA結果まとめ](/ja/news/golden-joystick-awards-2026-nominations) · [72時間で400万本突破](/ja/news/phantom-blade-zero-4-million-milestone)
 
 ## 1. 絶望の中の復讐：余命六十六日
 首領殺しの濡れ衣を着せられた主人公「魂（ソウル）」。瀕死の重傷を負うが、謎の医師によって命を繋ぎ止められる。しかし、その余命はわずか66日。カウントダウンが止まる前に、影の組織「秩序」を相手に最後の戦いに挑む。
@@ -204,16 +204,17 @@ keywords:
 
 > 📰 詳細まとめ：[『影之刃零』発売72時間で400万本突破、Steamピーク83.3万人](/ja/news/phantom-blade-zero-4-million-milestone) · [発売初日まとめ](/ja/news/phantom-blade-zero-launch-day)
 
-## 10. 国際アワード＆発売1か月マイルストーン：TGA 2026 5部門選出・GJA準優勝・新コンテンツ開発中
+## 10. 国際アワード＆発売後マイルストーン：TGA 2026 最優秀アクション受賞・Steamアワード最終候補・新コンテンツ開発中
 
 10月末の発売以降、『ファントムブレイド ゼロ』は年末のアワードシーズンと長期的なプレイヤー評価の双方で目覚ましい成果を積み上げています。
-- **The Game Awards 2026（5部門ノミネート・11月18日発表）**：**Game of the Year**（『007 First Light』『Control Resonant』『Grand Theft Auto VI』『Resident Evil Requiem』『The Legend of Zelda: Ocarina of Time』との6作決戦）、**Best Game Direction**、**Best Art Direction**、**Best Score and Music**（作曲：**薄彩生 / Caisheng Bo**）、**Best Action Game** の計5部門に選出。ファン投票の **Player's Voice** でも第1ラウンド（30作品）を突破して **第2ラウンドのトップ10** に入りました。授賞式は現地 **12月10日** にロサンゼルスで開催（オープニングアクト **4:30 PM PT** / 北京時間 **12月11日 08:30**、本編 **5:00 PM PT** / 北京時間 **12月11日 09:00**）。
+- **The Game Awards 2026 最優秀アクションゲーム受賞（太平洋時間12月10日／北京時間12月11日）**：**Game of the Year**、**Best Game Direction**、**Best Art Direction**、**Best Score and Music**（作曲：**薄彩生 / Caisheng Bo**）、**Best Action Game** の主要5部門ノミネート（およびPlayer's Voice第2ラウンドのトップ10入り）から、見事に **Best Action Game（最優秀アクションゲーム）** を受賞。2024年の『黒神話：悟空』に続き、中国産シングルプレイAAAが3年で2度目の栄冠に輝きました。ディレクターの **梁其偉（Soulframe Liang）** 氏は「中国のカンフーは戦って殺し合うためのものではなく、愛する人々を守るためのものだ」と語り、会場に駆けつけた **ドニー・イェン（甄子丹）** 氏や長年のファンへ感謝を述べました（GOTYおよびPlayers' Voiceは『Grand Theft Auto VI』が獲得）。
+- **Steamアワード 2026 2部門最終ノミネート（12月17日）**：10周年記念Steamアワードにて **ゲームオブザイヤー** および **得意ではないけれど大好きなゲーム** の2部門で最終候補に選出（最終投票は **2027年1月2日** まで）。発売直後の新作のため、2026年ウィンターセールでは通常価格での販売となっています。
 - **第44回ゴールデン・ジョイスティック・アワード（11月11日発表・準優勝）**：**Ultimate Game of the Year** にて一般得票率 **16%** で **準優勝** を獲得。10月29日発売から投票締切まで約2日という条件ながら、首位『Resident Evil Requiem』（17%）にわずか1ポイント差まで迫りました。
 - **Steam「圧倒的に好評」＆毎日10万人超の同接（11月末）**：発売1か月時点でSteamレビュー評価は **「圧倒的に好評」（好評率 約95%〜97%）** へと上昇し、日々のピーク同時接続数も **10万人超** を維持しています。
 - **大型最適化パッチ 1.0304629（11月27〜28日、約7GB）**：PC版のVRAMおよびシステムメモリ使用量を大幅に低減（特に雪原シーンやカットシーンの安定性を改善）し、低い地形での移動やPC版マウスロックオン感度を調整。さらに **「コンバットアシスト（Combat Assist）」** 設定グループを追加し、**霊蛇軟剣（Soft Snake Sword）** やガード姿勢の手触りもバランス調整されました。
 - **新コンテンツ開発の公式確認＆2027年PS5ディスク版**：11月末の発売1か月感謝レターにて、クリエイティブディレクターの **梁其偉（Soulframe Liang）** 氏が初月売上が「予想を大きく上回った」と報告し、**新たなゲームプレイコンテンツおよびストーリー拡張を鋭意開発中である** と正式発表（具体的な形態・価格・配信時期は未発表）。またS-GAMEは独立した **PS5物理ディスク版** を **2027年** に展開予定であることも明らかにしています。
 
-> 📰 関連記事を読む：[TGA 2026 ノミネート＆見どころ：『ファントムブレイド ゼロ』がGOTY含む5部門選出](/ja/news/the-game-awards-2026-chinese-aaa-nominations) · [2026年GJAノミネート・結果記事](/ja/news/golden-joystick-awards-2026-nominations)
+> 📰 関連記事を読む：[TGA 2026 結果発表：『影之刃零』最優秀アクション賞受賞](/ja/news/the-game-awards-2026-chinese-aaa-winners) · [TGA 2026 ノミネート記事](/ja/news/the-game-awards-2026-chinese-aaa-nominations) · [2026年GJA結果記事](/ja/news/golden-joystick-awards-2026-nominations)
 
 ## 11. よくある質問（FAQ）
 

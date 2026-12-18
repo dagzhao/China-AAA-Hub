@@ -41,6 +41,7 @@ export default {
       phantomBlade: '影之刃零',
       tides: 'Tides of Annihilation',
       news: '最新情報',
+      tga2026Winners: 'TGA 2026 受賞結果＆冬セール',
       tga2026: 'TGA 2026 ノミネート',
       yanyunBeyond: '風燕伝「Beyond」発表会',
       goldenJoystick: '2026年 GJA結果',

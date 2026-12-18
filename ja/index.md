@@ -38,6 +38,15 @@ image: "/images/wukong-2.jpg"
 
 <main>
 
+<a class="award-spotlight" href="/ja/news/the-game-awards-2026-chinese-aaa-winners">
+  <div class="award-spotlight-body">
+    <span class="award-spotlight-pill">🏆 TGA 2026 2冠速報 · 12月18日更新</span>
+    <p class="award-spotlight-title">『影之刃零』最優秀アクション賞 · 『風燕伝』最優秀モバイル賞を受賞</p>
+    <p class="award-spotlight-desc">The Game Awards 2026で中国AAAが2部門制覇。Steamアワード最終候補と『黒神話：悟空』30%オフ冬セールも総まとめ。</p>
+  </div>
+  <span class="award-spotlight-cta">詳細レポートを読む →</span>
+</a>
+
 ## 🎮 主要プロジェクト 
 
 <div class="special-sections">
@@ -60,7 +69,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>影之刃零 (Phantom Blade Zero)</h3>
-    <p>GJA 2026 GOTY準優勝（16%）に続き、The Game Awards 2026でGOTY含む5部門ノミネート。発売72時間で400万本突破、Steam好評率95%超、新コンテンツ開発中。</p>
+    <p>TGA 2026 最優秀アクションゲーム受賞（GOTY含む5部門選出）、Steamアワード2026 GOTY最終候補。発売72時間で400万本突破、Steam好評率95%超、新コンテンツ開発中。</p>
     <div class="image-row">
       <img src="/images/pbzero-1.jpg" alt="影之刃零の戦闘クローズアップ" loading="lazy"/>
       <img src="/images/pbzero-2.jpg" alt="影之刃零のスタイルアート" loading="lazy"/>
@@ -96,7 +105,7 @@ image: "/images/wukong-2.jpg"
 <div class="project-card-custom">
   <div class="card-content">
     <h3>風燕伝（燕雲十六声）</h3>
-    <p>登録プレイヤー1億人突破・TGA 2026最優秀モバイル候補。「滹沱戦役」とDLSS 5に続き、12月25日に大型拡張「江南（杭州）」を無料配信。2027年はミシェル・ヨーとコラボ。</p>
+    <p>TGA 2026 最優秀モバイルゲーム受賞・登録プレイヤー1億人突破。「滹沱戦役」とDLSS 5に続き、12月25日に無料大型拡張「江南（杭州）」を配信。2027年はミシェル・ヨーとコラボ。</p>
     <div class="image-row">
       <img src="/images/yanyun-1.jpg" alt="燕雲の風景" loading="lazy"/>
       <img src="/images/yanyun-2.jpg" alt="燕雲の戦闘シーン" loading="lazy"/>
@@ -127,6 +136,12 @@ image: "/images/wukong-2.jpg"
 
 <div class="chronicle-grid">
 
+<a class="chronicle-card" href="/ja/news/the-game-awards-2026-chinese-aaa-winners">
+  <span class="chronicle-status is-gold">🏆 12月18日 · TGA 2026 結果</span>
+  <h3>TGA 2026：『影之刃零』＆『風燕伝』2冠達成</h3>
+  <p>最優秀アクション＆モバイル制覇、梁其偉氏の名スピーチ、Steamアワード候補、『悟空』冬セール30%オフ。</p>
+</a>
+
 <a class="chronicle-card" href="/ja/news/the-game-awards-2026-chinese-aaa-nominations">
   <span class="chronicle-status">12月9日 · TGA 2026</span>
   <h3>TGA 2026：『影之刃零』GOTY含む5部門選出</h3>
@@ -143,12 +158,6 @@ image: "/images/wukong-2.jpg"
   <span class="chronicle-status">11月11日 · 業界速報</span>
   <h3>2026年GJA結果発表</h3>
   <p>『ファントムブレイド ゼロ』が16%の得票でGOTY準優勝、『黒神話：鍾馗』は最優秀期待作にノミネート。</p>
-</a>
-
-<a class="chronicle-card" href="/ja/news/phantom-blade-zero-4-million-milestone">
-  <span class="chronicle-status">11月2日 · 影之刃零</span>
-  <h3>72時間で世界400万本突破</h3>
-  <p>売上10億元超で3日で開発費回収、Steam開幕週末ピーク83.3万人。</p>
 </a>
 
 </div>

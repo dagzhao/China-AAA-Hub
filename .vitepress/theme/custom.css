@@ -48,6 +48,9 @@
   --accent-dim: #e05555;
 
   --gold: #ffd700;
+  --gold-text: #f3c95b;
+  --gold-soft: rgba(243, 201, 91, 0.11);
+  --gold-line: rgba(243, 201, 91, 0.32);
 
   /* 节奏：4 的倍数 */
   --sp-1: 4px;
@@ -469,17 +472,35 @@
 
 /* feature 卡 */
 .VPFeature {
+  position: relative;
+  overflow: hidden;
   border: 1px solid var(--ink-400);
   border-radius: var(--radius);
-  background: var(--ink-600);
+  background: linear-gradient(180deg, var(--ink-600) 0%, var(--ink-700) 100%);
   transition: border-color 0.25s ease, transform 0.25s ease,
     box-shadow 0.25s ease;
+}
+
+.VPFeature::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cinnabar), var(--accent), transparent 85%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
 }
 
 .VPFeature:hover {
   border-color: var(--cinnabar);
   transform: translateY(-4px);
   box-shadow: var(--shadow-card);
+}
+
+.VPFeature:hover::after {
+  opacity: 1;
 }
 
 .VPFeature .title {
@@ -912,6 +933,7 @@
 .vp-doc th {
   background: var(--ink-600);
   color: var(--paper);
+  border-bottom: 2px solid var(--cinnabar-line);
 }
 
 .vp-doc tr:nth-child(2n) {
@@ -1008,6 +1030,7 @@
   .VPFeature:hover,
   .highlight-card:hover,
   a.chronicle-card:hover,
+  .award-spotlight:hover,
   .VPNavBar .logo:hover {
     transform: none;
   }
@@ -1538,4 +1561,175 @@ div.chronicle-card:hover {
 
 .vp-doc details.faq-item .faq-answer strong {
   color: var(--paper);
+}
+
+/* ===== 19. TGA 荣耀捷报横幅（首页 .award-spotlight）=======================
+   用暗墨渐变 + 烫金细边 + 朱砂微光，在不喧宾夺主的前提下突出里程碑大奖。 */
+.award-spotlight {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-5);
+  margin: var(--sp-5) 0 var(--sp-6);
+  padding: var(--sp-5) var(--sp-6);
+  border: 1px solid var(--gold-line);
+  border-top: 2px solid var(--gold-text);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(
+      ellipse 45% 120% at 8% 0%,
+      rgba(243, 201, 91, 0.1),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 40% 100% at 96% 100%,
+      rgba(163, 0, 0, 0.14),
+      transparent 72%
+    ),
+    linear-gradient(145deg, var(--ink-600) 0%, var(--ink-700) 100%);
+  text-decoration: none !important;
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.award-spotlight:hover {
+  border-color: var(--gold-text);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
+}
+
+.award-spotlight:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+}
+
+.award-spotlight-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.award-spotlight-pill {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--gold-line);
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.award-spotlight-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--paper);
+}
+
+.award-spotlight-desc {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--paper-dim);
+}
+
+.award-spotlight-cta {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--gold-line);
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.award-spotlight:hover .award-spotlight-cta {
+  background: var(--cinnabar);
+  border-color: var(--cinnabar);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .award-spotlight {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--sp-4);
+    gap: var(--sp-4);
+  }
+
+  .award-spotlight-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* 资讯卡烫金高光状态胶囊（用于重大获奖捷报） */
+.chronicle-status.is-gold {
+  border-color: var(--gold-line);
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  font-weight: 600;
+}
+
+/* ===== 20. 获奖感言/金句引语卡（.speech-quote）=========================== */
+.vp-doc .speech-quote {
+  position: relative;
+  margin: var(--sp-6) 0;
+  padding: var(--sp-5) var(--sp-6) var(--sp-5) var(--sp-6);
+  border: 1px solid var(--cinnabar-line);
+  border-left: 4px solid var(--cinnabar);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(243, 201, 91, 0.06),
+      transparent 55%
+    ),
+    linear-gradient(145deg, var(--ink-600) 0%, var(--ink-700) 100%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.vp-doc .speech-quote::before {
+  content: "“";
+  position: absolute;
+  top: 6px;
+  right: 18px;
+  font-size: 4.5rem;
+  line-height: 1;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--cinnabar-line);
+  pointer-events: none;
+  user-select: none;
+}
+
+.vp-doc .speech-quote p.speech-text {
+  margin: 0 0 var(--sp-3);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--paper);
+}
+
+.vp-doc .speech-quote p.speech-author {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--gold-text);
+  letter-spacing: 0.02em;
 }

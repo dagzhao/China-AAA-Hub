@@ -26,6 +26,10 @@ const toolItems = [
 
 const newsItems = [
   {
+    key: 'tga2026Winners',
+    path: '/news/the-game-awards-2026-chinese-aaa-winners'
+  },
+  {
     key: 'tga2026',
     path: '/news/the-game-awards-2026-chinese-aaa-nominations'
   },

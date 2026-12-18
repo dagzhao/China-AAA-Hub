@@ -41,6 +41,7 @@ export default {
       phantomBlade: '影之刃零',
       tides: '湮灭之潮',
       news: '最新动态',
+      tga2026Winners: 'TGA 2026 获奖赛果与冬促',
       tga2026: 'TGA 2026 提名与前瞻',
       yanyunBeyond: '燕云二周年「破界」前瞻',
       goldenJoystick: '2026 金摇杆奖',

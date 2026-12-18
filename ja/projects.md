@@ -61,13 +61,13 @@ keywords:
 <a class="chronicle-card" href="./projects/yanyun">
   <span class="chronicle-status">🟢 配信中</span>
   <h3>風燕伝（燕雲十六声）</h3>
-  <p>TGA最優秀モバイル候補 · 12月25日に無料大型拡張「江南（杭州）」配信。</p>
+  <p>TGA 2026 最優秀モバイル受賞 · 12月25日に無料大型拡張「江南（杭州）」配信。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/phantom-blade">
   <span class="chronicle-status">🟢 発売中</span>
   <h3>ファントムブレイド ゼロ</h3>
-  <p>TGA 2026でGOTY含む5部門候補 · GJA準優勝 · 新コンテンツ開発中。</p>
+  <p>TGA 2026 最優秀アクション受賞 · SteamアワードGOTY候補 · 新コンテンツ開発中。</p>
 </a>
 
 <a class="chronicle-card" href="./projects/tides-of-annihilation">

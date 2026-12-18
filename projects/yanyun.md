@@ -1,6 +1,6 @@
 ---
-title: "Where Winds Meet — Free Jiangnan Expansion Dec 25, Michelle Yeoh, DLSS 5 & TGA 2026"
-description: "Where Winds Meet 2026 updates: Dec 25 free Jiangnan expansion (Hangzhou), Michelle Yeoh collaboration, TGA 2026 Best Mobile Game nomination, NVIDIA DLSS 5 live, Hutuo Battlefield and 100M+ players."
+title: "Where Winds Meet — TGA 2026 Best Mobile Winner, Free Jiangnan Dec 25 & Michelle Yeoh"
+description: "Where Winds Meet 2026 updates: TGA 2026 Best Mobile Game winner, Dec 25 free Jiangnan expansion (Hangzhou with Tim Yip), Michelle Yeoh collaboration, NVIDIA DLSS 5 live, and 100M+ players."
 image: "/images/yanyun-1.jpg"
 date: 2026-02-05
 keywords:
@@ -18,7 +18,7 @@ keywords:
 
 # Where Winds Meet
 
-> 📰 **Latest:** [Beyond Showcase: Free Jiangnan Expansion Dec 25, Michelle Yeoh & 2027 Crossovers](/news/where-winds-meet-beyond-showcase-jiangnan-2026) · [Version 2.3 Qingzhou & DLSS 5](/news/where-winds-meet-2-3-qingzhou)
+> 📰 **Latest:** [TGA 2026 Winners: Where Winds Meet Wins Best Mobile Game](/news/the-game-awards-2026-chinese-aaa-winners) · [Beyond Showcase: Free Jiangnan Expansion Dec 25](/news/where-winds-meet-beyond-showcase-jiangnan-2026) · [Version 2.3 Qingzhou & DLSS 5](/news/where-winds-meet-2-3-qingzhou)
 
 ## 1. Historical Context: The Chaos of Yanyun
 Set during the turbulent end of the Five Dynasties and Ten Kingdoms period, the game explores a world where old orders have crumbled. In the desolate lands of the Sixteen Prefectures of Yanyun, players take on the role of a wanderer forging their own path amidst the tides of history.
@@ -114,15 +114,15 @@ The China server has its own, faster content cadence:
 - **100 million players** — On **August 26, 2026**, NetEase announced **100 million cumulative registered players** (up from 80 million+ in June) and reiterated the milestone in its **November Q3 financial report**. This is registrations, not monthly active users.
 - **Mobile revenue** — About **$223.7 million** by **June 16, 2026** (AppMagic estimate), including roughly **$94.2 million** since the December 2025 global mobile launch; China accounts for about **77%** of recent mobile revenue.
 - **Steam** — The all-time peak was around **250,600** at the November 2025 launch; the **October 2026 peak is 20,678**, with a monthly average of about **8,647**. Ratings sit at **86–87% positive** across 113,000–116,000 reviews; Metacritic is around **71** from critics and **6.9–7.2** from users.
-- **Awards** — Won **Best Mobile Game** at Gamescom 2026 (where the 100-million milestone was announced), and earned a **The Game Awards 2026 (TGA 2026)** nomination for **Best Mobile Game** on **November 18, 2026** (ceremony on December 10 PT / December 11 Beijing Time). It did not appear at TGS 2026.
+- **Awards** — Won **Best Mobile Game** at **The Game Awards 2026 (TGA 2026)** on **December 10 PT / December 11 Beijing Time** (topping *Arknights: Endfield*, *Monster Hunter Outlanders*, *Neverness to Everness*, and *Pokémon Champions*), becoming NetEase's first self-developed title to claim the honor and capping off its Gamescom 2026 Best Mobile Game win. To celebrate, the team distributed thank-you player rewards (**5× Lingering Melodies**, **5× Resonating Melodies**, and the **"A Feather's Promise"** hair accessory). It did not appear at TGS 2026.
 - **Crossovers** — *The Legend of White Snake* event "牵缘记" launched **August 2**; KFC ran a 400-store campaign in March; McDonald's ran a Mid-Autumn collaboration from **September 16 to October 7**; Taiwan's icash 2.0 released eight themed cards from **September 30 to December 31**.
 - **Switch 2** — No announcement. Producer **Joy Chen** has said the team has heard the requests but will only expand to new hardware when it can deliver a **fully equivalent experience**, not merely to hit a deadline.
 
-## 9. TGA 2026 Nomination & "Beyond" 2nd Anniversary Showcase (Dec 4, 2026)
+## 9. TGA 2026 Best Mobile Win & "Beyond" 2nd Anniversary Showcase (Dec 2026)
 
-On **December 4, 2026**, NetEase Games and Everstone Studio hosted ***Where Winds Meet: Beyond Showcase*** (Chinese theme: **"World Wuxia, Two Years in Unison / Beyond"**), laying out the game's late-2026 and 2027 roadmap on the heels of its **TGA 2026 Best Mobile Game** nomination and **November 24** global **NVIDIA DLSS 5** launch:
+On **December 4, 2026**, NetEase Games and Everstone Studio hosted ***Where Winds Meet: Beyond Showcase*** (Chinese theme: **"World Wuxia, Two Years in Unison / Beyond"**), laying out the game's late-2026 and 2027 roadmap before claiming **TGA 2026 Best Mobile Game** on **December 10 PT / December 11 Beijing Time** (following the **November 24** global **NVIDIA DLSS 5** launch):
 
-- **Free "Jiangnan" expansion launches globally on December 25, 2026** — The game's largest map expansion yet opens with the Song-era canal metropolis of **Hangzhou**, featuring **12 distinct districts**, **15,000+ active NPCs**, and **layered water-and-land exploration**.
+- **Free "Jiangnan" expansion launches globally on December 25, 2026** — The game's largest map expansion yet opens with the Song-era canal metropolis of **Hangzhou**, featuring **12 distinct districts**, **15,000+ active NPCs**, **100+ hours of exploration**, and environmental/art direction crafted with Academy Award–winning production designer **Tim Yip**, alongside the *Memories of Jiangnan* and folk-horror *Blood and Silk* campaigns.
 - **China server 2nd Anniversary "Beyond" (破界) progress** — Running ahead of the global schedule, the Chinese version's concurrent 2nd Anniversary update expands into the eerie **Gusu** region, the **Weiyang City** story finale, the new **Coiling Dragon Staff** martial art, and a **custom body-type system**.
 - **Oscar winner Michelle Yeoh joins** — Academy Award–winning actress **Michelle Yeoh** was named **Global Martial Arts Grandmaster**, launching an in-depth 2027 collaboration celebrating the "Beyond" wuxia spirit.
 - **Three major 2027 crossovers** — Official collaborations were announced with ***Detroit: Become Human***, ***Kingdom Come: Deliverance II***, and ***The Blood of Dawnwalker*** (specific 2027 release dates and formats to be revealed later).

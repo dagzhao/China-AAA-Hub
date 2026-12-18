@@ -40,6 +40,7 @@ export default {
       phantomBlade: 'Phantom Blade: Lore',
       tides: 'Tides of Annihilation: Lore',
       news: 'Latest Updates',
+      tga2026Winners: 'TGA 2026 Winners & Steam Sale',
       tga2026: 'The Game Awards 2026',
       yanyunBeyond: 'Where Winds Meet: Beyond',
       goldenJoystick: 'Golden Joystick 2026',
