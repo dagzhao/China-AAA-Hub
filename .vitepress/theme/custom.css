@@ -703,9 +703,15 @@
 /* 工具入口 */
 .tool-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--sp-5);
   margin: var(--sp-5) 0 var(--sp-2);
+}
+
+@media (max-width: 900px) {
+  .tool-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .tool-card {
@@ -1055,10 +1061,6 @@
 
   .card-content h3 {
     font-size: 1.2rem;
-  }
-
-  .tool-grid {
-    grid-template-columns: 1fr;
   }
 
   .image-row {

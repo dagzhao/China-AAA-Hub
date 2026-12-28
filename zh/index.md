@@ -171,6 +171,14 @@ image: "/images/wukong-2.jpg"
 ## 🧰 小工具
 
 <div class="tool-grid">
+  <a class="tool-card" href="/zh/name-generator">
+    <span class="tool-card-icon">✒️</span>
+    <h3>中国风游戏起名器</h3>
+    <p>融合道儒佛、楚辞唐诗宋词、五行武侠与山海志怪九大脉络，为你生成带真实典籍出处、发音朗读与水墨印章名帖的东方游戏名。</p>
+    <span class="tool-card-meta">108 枚典籍名号 · 9 大流派</span>
+    <span class="tool-card-cta">开始起名 →</span>
+  </a>
+
   <a class="tool-card" href="/zh/quiz">
     <span class="tool-card-icon">🔮</span>
     <h3>神话人格测验</h3>

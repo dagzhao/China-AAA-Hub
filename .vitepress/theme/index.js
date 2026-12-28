@@ -2,6 +2,7 @@ import DefaultTheme from 'vitepress/theme'
 import './custom.css'
 import MythQuiz from './components/MythQuiz.vue'
 import GlossaryTool from './components/GlossaryTool.vue'
+import NameGenerator from './components/NameGenerator.vue'
 
 // 仅在浏览器环境下执行
 if (typeof window !== 'undefined') {
@@ -18,6 +19,7 @@ export default {
     // 全局注册交互式小工具，供三语页面直接以 <MythQuiz /> / <GlossaryTool /> 引用
     app.component('MythQuiz', MythQuiz)
     app.component('GlossaryTool', GlossaryTool)
+    app.component('NameGenerator', NameGenerator)
 
     // SPA pageviews are handled automatically by GA4 enhanced measurement
     // ("Page changes based on browser history events"). No manual gtag('config')

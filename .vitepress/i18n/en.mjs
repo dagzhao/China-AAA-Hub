@@ -27,6 +27,7 @@ export default {
       beasts: '04 · Beasts & Myths'
     },
     tools: {
+      nameGenerator: 'Chinese Name Generator',
       quiz: 'Archetype Quiz',
       glossary: 'Culture Glossary'
     },

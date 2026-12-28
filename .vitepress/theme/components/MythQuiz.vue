@@ -254,6 +254,12 @@ onBeforeUnmount(cancelPick)
 
         <div class="quiz-actions">
           <a class="quiz-btn-primary" :href="result.href">{{ result.cta }} →</a>
+          <a
+            class="quiz-btn-ghost"
+            :href="`${localePrefix}/name-generator?archetype=${result.id}`"
+          >
+            {{ t.forgeName }} →
+          </a>
           <button class="quiz-btn-ghost" type="button" @click="share">
             {{ copied ? t.copied : t.share }}
           </button>
@@ -359,19 +365,21 @@ onBeforeUnmount(cancelPick)
 }
 
 .quiz-btn-ghost {
+  display: inline-block;
   background: transparent;
   border: 1px solid var(--ink-400, #2e2e32);
-  color: var(--paper-dim, #a8a29b);
+  color: var(--paper-dim, #a8a29b) !important;
   border-radius: var(--radius-pill, 999px);
   padding: 10px 20px;
   font-size: 0.88rem;
+  text-decoration: none !important;
   cursor: pointer;
   transition: border-color 0.2s ease, color 0.2s ease;
 }
 
 .quiz-btn-ghost:hover {
   border-color: var(--accent, #ff4d4d);
-  color: var(--accent, #ff4d4d);
+  color: var(--accent, #ff4d4d) !important;
 }
 
 /* 焦点环统一走 --ring，与 custom.css 里其它可点组件保持一致 */

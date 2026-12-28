@@ -170,10 +170,18 @@ image: "/images/wukong-2.jpg"
 ## 🧰 Tools
 
 <div class="tool-grid">
+  <a class="tool-card" href="/name-generator">
+    <span class="tool-card-icon">✒️</span>
+    <h3>Chinese Name Generator</h3>
+    <p>Forge an authentic Chinese RPG name, Daoist moniker, or Steam alias across 9 classical traditions — with exact citations, pronunciation, and ink-seal card export.</p>
+    <span class="tool-card-meta">108 curated names · 9 traditions</span>
+    <span class="tool-card-cta">Forge a name →</span>
+  </a>
+
   <a class="tool-card" href="/quiz">
     <span class="tool-card-icon">🔮</span>
     <h3>Archetype Quiz</h3>
-    <p>Six questions, no right answers. Find out which of six archetypes you have been playing all along — the rebel, the judge, the alchemist, the blade, the nameless, the wanderer.</p>
+    <p>Six questions, no right answers. Find out which of six archetypes you have been playing all along — the destined one, the judge, the alchemist, the blade, the nameless, the wanderer.</p>
     <span class="tool-card-meta">6 questions · about 90 seconds</span>
     <span class="tool-card-cta">Take the quiz →</span>
   </a>

@@ -28,6 +28,7 @@ export default {
       beasts: '04 · 山海の異獣'
     },
     tools: {
+      nameGenerator: '中国風ゲーム名生成',
       quiz: '神話原型診断',
       glossary: '文化デコード辞典'
     },

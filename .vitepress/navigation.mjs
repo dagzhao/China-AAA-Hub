@@ -20,6 +20,7 @@ const cultureItems = [
 ]
 
 const toolItems = [
+  { key: 'nameGenerator', path: '/name-generator' },
   { key: 'quiz', path: '/quiz' },
   { key: 'glossary', path: '/glossary' }
 ]

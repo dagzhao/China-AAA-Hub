@@ -28,6 +28,7 @@ export default {
       beasts: '04 · 山海异兽'
     },
     tools: {
+      nameGenerator: '中国风游戏起名器',
       quiz: '神话人格测验',
       glossary: '文化解码词典'
     },

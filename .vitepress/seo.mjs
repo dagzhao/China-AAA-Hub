@@ -234,7 +234,13 @@ function pageKind(route) {
   const { base } = splitLocale(route)
   const normalized = normalizeRoute(base)
   if (normalized === '/') return 'home'
-  if (normalized === '/glossary' || normalized === '/quiz') return 'tool'
+  if (
+    normalized === '/glossary' ||
+    normalized === '/quiz' ||
+    normalized === '/name-generator'
+  ) {
+    return 'tool'
+  }
   if (GAME_METADATA[normalized]) return 'game'
   if (COLLECTION_ROUTES.has(normalized)) return 'collection'
   return 'article'

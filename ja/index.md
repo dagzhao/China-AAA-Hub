@@ -171,6 +171,14 @@ image: "/images/wukong-2.jpg"
 ## 🧰 ツール
 
 <div class="tool-grid">
+  <a class="tool-card" href="/ja/name-generator">
+    <span class="tool-card-icon">✒️</span>
+    <h3>中国風ゲーム名生成</h3>
+    <p>道家・儒家・禅・楚辞・唐詩・宋詞・五行・武侠・山海神話の9系譜から、古典典拠・発音音声・水墨印章カード付きの名号を生成します。</p>
+    <span class="tool-card-meta">厳選108名 · 全9系譜</span>
+    <span class="tool-card-cta">名号を作る →</span>
+  </a>
+
   <a class="tool-card" href="/ja/quiz">
     <span class="tool-card-icon">🔮</span>
     <h3>神話原型診断</h3>
